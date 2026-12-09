@@ -1,0 +1,17 @@
+Dual Licence for voyagerforge-dev/yash
+======================================
+
+Copyright (c) 2026 Yashvardhan Padhi
+
+This repository is dual-licensed by content type:
+
+1. Persona text and documentation (`*.md`, `content/**`):
+   Licensed under the Creative Commons Attribution 4.0 International License
+   (CC BY 4.0).
+   Full text: LICENSES/CC-BY-4.0.txt
+   Canonical URL: https://creativecommons.org/licenses/by/4.0/
+
+2. Scripts, workflows, and integration tooling (`scripts/**`, `skills/**/scripts/**`, `integrations/**`, `.github/**`):
+   Licensed under the MIT License.
+   Full text: LICENSES/MIT.txt
+   Canonical URL: https://opensource.org/licenses/MIT
