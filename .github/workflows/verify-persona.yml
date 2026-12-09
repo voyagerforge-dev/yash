@@ -1,0 +1,41 @@
+name: Verify persona
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: Privacy gate and persona check
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Run persona verification
+        env:
+          PERSONA_CLIENT_DENYLIST: ${{ secrets.PERSONA_CLIENT_DENYLIST }}
+        run: node scripts/verify-persona.mjs
+
+      - name: Test persona verification rules
+        run: node --test scripts/test-verify-persona.mjs
+
+      - name: Test pull script
+        run: node --test scripts/test-pull-yash.mjs
+
+      - name: Check pull script CLI
+        run: node scripts/pull-yash.mjs --help
+
+      - name: Check bundled skill pull script CLI
+        run: node skills/yash/scripts/pull-yash.mjs --help

@@ -1,0 +1,38 @@
+name: Path guard
+
+on:
+  pull_request_target:
+    types: [opened, synchronize, reopened, labeled, unlabeled]
+
+permissions:
+  pull-requests: read
+
+jobs:
+  path-guard:
+    name: Human-curated path guard
+    runs-on: ubuntu-latest
+    steps:
+      - name: Require human-reviewed label for human-curated paths
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          LABELS: ${{ toJson(github.event.pull_request.labels.*.name) }}
+        run: |
+          files=$(gh api "repos/${GITHUB_REPOSITORY}/pulls/${PR_NUMBER}/files" --paginate --jq '.[] | .filename, (.previous_filename // empty)') || {
+            echo "Failed to list pull request files"
+            exit 1
+          }
+          changed=$(printf '%s\n' "$files" \
+            | grep -E '^(scripts|skills|integrations|\.github|LICENSES)/|^(ENTRY|WHO|EXPERIENCE|HOW_I_WORK|ROLE_FIT)\.md$|^LICENSE$' || true)
+          if [ -z "$changed" ]; then
+            echo "No human-curated paths changed."
+            exit 0
+          fi
+          if echo "$LABELS" | jq -e 'index("human-reviewed")' > /dev/null; then
+            echo "Human-curated paths changed with human-reviewed label:"
+            echo "$changed"
+            exit 0
+          fi
+          echo "Human-curated paths changed without the human-reviewed label:"
+          echo "$changed"
+          exit 1

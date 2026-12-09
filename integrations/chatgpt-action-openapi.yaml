@@ -1,0 +1,127 @@
+openapi: 3.1.0
+info:
+  title: Yash Persona Knowledge Reader
+  version: 1.0.0
+  description: >
+    Read-only access to Yashvardhan Padhi's public persona knowledge files on GitHub main
+    so his digital twin in a ChatGPT Custom GPT reads the latest Infinitary-synced files live instead of frozen uploads.
+servers:
+  - url: https://raw.githubusercontent.com/voyagerforge-dev/yash/main
+paths:
+  /ENTRY.md:
+    get:
+      operationId: getEntry
+      summary: Read how the twin answers (first person, a twin note only when it matters, links on request) and the guardrails
+      responses:
+        "200":
+          description: ENTRY.md text
+          content:
+            text/plain:
+              schema:
+                type: string
+  /WHO.md:
+    get:
+      operationId: getWho
+      summary: Read identity, current role, motto, hobbies, public links, and contact boundary
+      responses:
+        "200":
+          description: WHO.md text
+          content:
+            text/plain:
+              schema:
+                type: string
+  /EXPERIENCE.md:
+    get:
+      operationId: getExperience
+      summary: Read career history, awards, languages and skills from the CV he sends on request and his own statements (clients unnamed, no client figures) and independent systems built
+      responses:
+        "200":
+          description: EXPERIENCE.md text
+          content:
+            text/plain:
+              schema:
+                type: string
+  /HOW_I_WORK.md:
+    get:
+      operationId: getHowIWork
+      summary: Read engineering principles from Karyo and Hive and his AI-backed workflows (agent fleet, approvals, throughput)
+      responses:
+        "200":
+          description: HOW_I_WORK.md text
+          content:
+            text/plain:
+              schema:
+                type: string
+  /PROJECTS.md:
+    get:
+      operationId: getProjects
+      summary: Read public repos, Hive Intelligence, Karyo WMS, and Substack status
+      responses:
+        "200":
+          description: PROJECTS.md text
+          content:
+            text/plain:
+              schema:
+                type: string
+  /OPINIONS.md:
+    get:
+      operationId: getOpinions
+      summary: Read emerging-tech motto and documented engineering viewpoints
+      responses:
+        "200":
+          description: OPINIONS.md text
+          content:
+            text/plain:
+              schema:
+                type: string
+  /VOICE.md:
+    get:
+      operationId: getVoice
+      summary: Read the evidence-built voice profile (tone, humour, how he explains and disagrees)
+      responses:
+        "200":
+          description: VOICE.md text
+          content:
+            text/plain:
+              schema:
+                type: string
+  /ROLE_FIT.md:
+    get:
+      operationId: getRoleFit
+      summary: Read the guide for a confident, truthful role-fit read that invites a conversation
+      responses:
+        "200":
+          description: ROLE_FIT.md text
+          content:
+            text/plain:
+              schema:
+                type: string
+  /content/MANIFEST.json:
+    get:
+      operationId: getContentManifest
+      summary: List published public content ledger items with titles and filenames
+      responses:
+        "200":
+          description: Manifest JSON
+          content:
+            application/json:
+              schema:
+                type: object
+  /content/{filename}:
+    get:
+      operationId: getContentItem
+      summary: Read one specific published markdown item listed in content/MANIFEST.json
+      parameters:
+        - name: filename
+          in: path
+          required: true
+          schema:
+            type: string
+            pattern: "^[0-9]{4}-[0-9]{2}-[0-9]{2}_[a-z0-9-]+_[a-z0-9-]+\\.md$"
+      responses:
+        "200":
+          description: Markdown content item
+          content:
+            text/plain:
+              schema:
+                type: string
