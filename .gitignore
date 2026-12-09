@@ -1,0 +1,2 @@
+# Private client-name list for the client guard in scripts/verify-persona.mjs. Never commit it.
+.client-denylist.local

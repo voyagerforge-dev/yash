@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-06T23:41:00Z",
+  "files": [
+    {
+      "path": "content/2026-12-06_site_workbench-and-motto.md",
+      "sha256": "27079d639babfbdbdae2571c95aadb884fa29c4b5cf471e3e92dfc4e2a6b444a",
+      "source": "site",
+      "published_at": "2026-12-06",
+      "url": "https://yash.voyagerforge.dev",
+      "title": "Personal Workbench and Emerging-Tech Motto"
+    },
+    {
+      "path": "content/2026-12-06_site_karyo-research-principles.md",
+      "sha256": "bacdd224749b7bbfa29ef0e2f5e45ffd85af94c37b03019f59b2ad08cbcdc840",
+      "source": "site",
+      "published_at": "2026-12-06",
+      "url": "https://karyowms.com",
+      "title": "Karyo: Research Project Framing and Design Principles"
+    },
+    {
+      "path": "content/2026-12-06_site_hive-deterministic-first.md",
+      "sha256": "3a3554ea87b2b285d3ef0e6d5d2f5f598a10211401532e90d5e369d0704b99a8",
+      "source": "site",
+      "published_at": "2026-12-06",
+      "url": "https://hive.voyagerforge.dev",
+      "title": "Hive Intelligence: Deterministic First"
+    },
+    {
+      "path": "content/2026-12-06_site_hive-principles-and-their-costs.md",
+      "sha256": "532ad6c7635f9d3f75247aeca0c5f68a9c4dd2bf6d03a9601b1a73775e7d4e3f",
+      "source": "site",
+      "published_at": "2026-12-06",
+      "url": "https://hive.voyagerforge.dev/docs/concepts/principles/",
+      "title": "Hive Principles: Six Decisions and What Each Cost"
+    },
+    {
+      "path": "content/2026-12-06_site_hive-alongside-an-existing-rag-system.md",
+      "sha256": "c68829945c2c05412e3d976f0c7d9c2bc97f23b42e8f6660de18ffe768c92e20",
+      "source": "site",
+      "published_at": "2026-12-06",
+      "url": "https://hive.voyagerforge.dev/docs/guides/alongside-rag/",
+      "title": "Using Hive Alongside an Existing RAG System"
+    }
+  ]
+}
