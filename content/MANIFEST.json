@@ -68,7 +68,7 @@
     },
     {
       "path": "content/2026-12-10_github_hive-intelligence-pr-3-jev-calibration.md",
-      "sha256": "d0cf6a8f4a98cc75103261a4e9994b2c440943e0dd70acf8ae8325665673204c",
+      "sha256": "42148c01be4278fdcf3cab8f9c0509302cc9b39e44af91d0fd4c4ec4c51229f6",
       "source": "github",
       "published_at": "2026-12-10",
       "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/3",
@@ -124,7 +124,7 @@
     },
     {
       "path": "content/2026-12-11_github_hive-intelligence-pr-10-mysql-workbooks-pdf.md",
-      "sha256": "20b0665d3d38f3ac59781d13f8bd1886a128ae8dd6efd429255b33099cf245e9",
+      "sha256": "d6e58b794aad6dd93b56d9dcbc5ea6a88103236fa802d697c44d062d93f50936",
       "source": "github",
       "published_at": "2026-12-11",
       "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/10",
