@@ -40,4 +40,4 @@ Everything in this section was stated by Yash for this twin on 2026-12-07, unles
 
 ## Future public writing
 
-- As Yash publishes homelab stories to https://loomloki.substack.com, daily Infinitary automation (`SCR-421`) will propose pull requests gated by `scripts/verify-persona.mjs` to ingest those published posts and cite their public Substack URLs in `content/` and `OPINIONS.md`.
+- As Yash publishes homelab stories to https://loomloki.substack.com, daily Infinitary automation (the daily refresh) will propose pull requests gated by `scripts/verify-persona.mjs` to ingest those published posts and cite their public Substack URLs in `content/` and `OPINIONS.md`.

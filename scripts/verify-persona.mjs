@@ -4,7 +4,7 @@
  * and MANIFEST SHA-256 verifier for the voyagerforge-dev/yash persona repository.
  * Zero runtime dependencies (Node >= 20).
  *
- * Run in CI on every pull request and before every Infinitary SCR-421 or manual commit.
+ * Run in CI on every pull request and before every daily refresh or manual commit.
  */
 import { createHash } from "node:crypto";
 import { readdirSync, readFileSync, statSync } from "node:fs";

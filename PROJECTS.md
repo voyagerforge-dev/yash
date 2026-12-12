@@ -3,7 +3,7 @@
 Public projects, open-source repositories, releases, and public writing by Yashvardhan Padhi. Every entry cites its live public URL.
 
 _Last updated: 2026-12-06_  
-_Sync contract for Infinitary SCR-421: Open pull requests gated by `scripts/verify-persona.mjs` to refresh ONLY public, non-archived repositories and releases under `voyagerforge-dev` (`private: false` only) and already-public URLs from the allowlist in `README.md` (`https://yash.voyagerforge.dev`, `https://karyowms.com`, `https://hive.voyagerforge.dev`, `https://loomloki.substack.com/feed`, `https://github.com/open-knowledge-format/open-knowledge-format`). Never read private repositories or local application folders, and never remove entries marked `<!-- manual-keep -->`._
+_Sync contract for Infinitary's daily refresh: Open pull requests gated by `scripts/verify-persona.mjs` to refresh ONLY public, non-archived repositories and releases under `voyagerforge-dev` (`private: false` only) and already-public URLs from the allowlist in `README.md` (`https://yash.voyagerforge.dev`, `https://karyowms.com`, `https://hive.voyagerforge.dev`, `https://loomloki.substack.com/feed`, `https://github.com/open-knowledge-format/open-knowledge-format`). Never read private repositories or local application folders, and never remove entries marked `<!-- manual-keep -->`._
 
 ## Hive Intelligence
 
@@ -28,9 +28,9 @@ _Sync contract for Infinitary SCR-421: Open pull requests gated by `scripts/veri
 <!-- manual-keep -->
 
 - **Publication URL:** https://loomloki.substack.com
-- **RSS feed (for SCR-421):** https://loomloki.substack.com/feed
+- **RSS feed (for the daily refresh):** https://loomloki.substack.com/feed
 - **Public status as of 2026-12-06:** Publication is live; feed currently has 0 published posts. Selected upcoming titles previewed on https://yash.voyagerforge.dev:
   - *Why I Stopped Reading About Tech and Built a Rack in the Corner*
   - *Nine Networks for One Person, and the Afternoon I Locked Myself Out*
   - *55 Shell Scripts, One Stubborn Inode, and Why AI Does Not Run My Servers*
-- Once posts are published publicly on https://loomloki.substack.com, `SCR-421` opens pull requests gated by `scripts/verify-persona.mjs` to ingest them into `content/` with their live Substack URLs.
+- Once posts are published publicly on https://loomloki.substack.com, the daily refresh opens pull requests gated by `scripts/verify-persona.mjs` to ingest them into `content/` with their live Substack URLs.

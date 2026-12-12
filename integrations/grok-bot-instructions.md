@@ -1,6 +1,6 @@
 # Ask Yash - Grok Bot Template Instructions
 
-Use these instructions when creating and publishing the public **Yash** Grok Bot template so importers keep a fresh local copy of the verified public files from `voyagerforge-dev/yash` on `main` (including daily Infinitary `SCR-421` updates merged via pull request).
+Use these instructions when creating and publishing the public **Yash** Grok Bot template so importers keep a fresh local copy of the verified public files from `voyagerforge-dev/yash` on `main` (including daily Infinitary updates from the daily refresh, merged via pull request).
 
 ## Setup checklist before publishing
 
