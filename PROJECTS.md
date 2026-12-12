@@ -2,7 +2,7 @@
 
 Public projects, open-source repositories, releases, and public writing by Yashvardhan Padhi. Every entry cites its live public URL.
 
-_Last updated: 2026-12-06_  
+_Last updated: 2026-12-12_  
 _Sync contract for Infinitary's daily refresh: Open pull requests gated by `scripts/verify-persona.mjs` to refresh ONLY public, non-archived repositories and releases under `voyagerforge-dev` (`private: false` only) and already-public URLs from the allowlist in `README.md` (`https://yash.voyagerforge.dev`, `https://karyowms.com`, `https://hive.voyagerforge.dev`, `https://loomloki.substack.com/feed`, `https://github.com/open-knowledge-format/open-knowledge-format`). Never read private repositories or local application folders, and never remove entries marked `<!-- manual-keep -->`._
 
 ## Hive Intelligence
@@ -13,15 +13,17 @@ _Sync contract for Infinitary's daily refresh: Open pull requests gated by `scri
 - **Current public release:** `0.9.0` on PyPI (7 Python packages, Python 3.12+, 31 cited doc pages)
 - **Why it exists:** Built (like Karyo) to help Yash get better and faster at his day job, motivated by the OKF design principles: human- and agent-readable plain Markdown + YAML frontmatter, git-native PR/diff review, vendor-neutral portability with zero lock-in, first-class provenance/trust/freshness, and direct usability with AI subscriptions without API serving costs.
 - **How it works:** Turns documentation into reviewed, cross-linked, git-versioned OKF concept cards served to AI agents over REST and MCP read doors. Retrieves and ranks cards without generating answers: zero vector index, zero embeddings, and zero model calls at serving time by default. Includes `hive-app` PR-based review workflow (`0.9.0`), with `hive-ingest` (local MCP ingest with optional Jev escalation ladder) and `hive-apispec` documented in the public README as coming next.
+- **Recent public work:** Ten pull requests merged on hive-intelligence between 9 and 11 Dec 2026, with no release tag yet. The titles show hive-ingest gaining unified reader support, local picture triage, local screenshot reading, per-kind Jev calibration, reuse of published decision records and MySQL schema workbook support. hive-serve gained a `get_asset` tool for on-demand visual assets. The site still names `0.9.0` as the current release.
 
 ## Karyo WMS
 <!-- manual-keep -->
 
 - **Site:** https://karyowms.com
 - **Licence & access:** Apache-2.0 on every module; source repository is private with read access granted by request via https://karyowms.com/access/
-- **Current public release:** `2.1.1`
+- **Current public release:** `2.1.2`
 - **What it is:** A self-hosted WMS built to get better and faster at his day job and to research, tinker, and play around with applying emerging tech to logistics software.
 - **Technical shape:** Kotlin on Quarkus (Java 21), PostgreSQL, 3 containers on 1 host (1.5 GB RAM to start), desktop console + handheld/phone floor scanner app, Core + 12 Admin-switched Extended capabilities (including optional Apache-2.0 slotting engine Loci), rule-based Floor Assessment, deterministic seven-stage warehouse flow model, and opt-in MCP tools where agents propose and people approve.
+- **Release 2.1.2 (site, read 2026-12-12):** Adds a Floor Assessment card on the Monitors page that names the stage under most pressure and the records behind it. It is rule-based and calls no model. An API flow model projects the floor forward before any setting changes. Outside agents reach twelve read tools, six prepare tools and three proposal tools over MCP, and every write is a proposal a person approves. The optional judgment connection ships off by default. The demo warehouse uses synthetic data.
 - *Scope note:* Independent self-hosted research project, not a commercial customer deployment.
 
 ## Homelab stories (Substack)
@@ -29,7 +31,7 @@ _Sync contract for Infinitary's daily refresh: Open pull requests gated by `scri
 
 - **Publication URL:** https://loomloki.substack.com
 - **RSS feed (for the daily refresh):** https://loomloki.substack.com/feed
-- **Public status as of 2026-12-06:** Publication is live; feed currently has 0 published posts. Selected upcoming titles previewed on https://yash.voyagerforge.dev:
+- **Public status as of 2026-12-12:** Publication is live; feed currently has 0 published posts. Selected upcoming titles previewed on https://yash.voyagerforge.dev:
   - *Why I Stopped Reading About Tech and Built a Rack in the Corner*
   - *Nine Networks for One Person, and the Afternoon I Locked Myself Out*
   - *55 Shell Scripts, One Stubborn Inode, and Why AI Does Not Run My Servers*

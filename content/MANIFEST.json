@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-06T23:41:00Z",
+  "updated_at": "2026-12-12T00:00:00Z",
   "files": [
     {
       "path": "content/2026-12-06_site_workbench-and-motto.md",
@@ -41,6 +41,94 @@
       "published_at": "2026-12-06",
       "url": "https://hive.voyagerforge.dev/docs/guides/alongside-rag/",
       "title": "Using Hive Alongside an Existing RAG System"
+    },
+    {
+      "path": "content/2026-12-12_site_karyo-2-1-2-research-release.md",
+      "sha256": "a76dc70244c91b8690a8ced9584ea670529cbd5bd3379915063d7c11f5847140",
+      "source": "site",
+      "published_at": "2026-12-12",
+      "url": "https://karyowms.com",
+      "title": "Karyo 2.1.2: Research Release Notes on the Public Site"
+    },
+    {
+      "path": "content/2026-12-09_github_hive-intelligence-pr-1-standing-rules.md",
+      "sha256": "04058206153bfcd01009df9743c38e527c1515a8e0074f5a8b8320269e0decd2",
+      "source": "github",
+      "published_at": "2026-12-09",
+      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/1",
+      "title": "hive-intelligence PR #1: settle recurring disagreements with standing rules"
+    },
+    {
+      "path": "content/2026-12-09_github_hive-intelligence-pr-2-ocr-table-grids.md",
+      "sha256": "149af5041b399e9e4374fea2449764d4e71f67e9a45040a2cb84517d7ec1ef71",
+      "source": "github",
+      "published_at": "2026-12-09",
+      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/2",
+      "title": "hive-intelligence PR #2: keep OCR table grids in saved picture readings"
+    },
+    {
+      "path": "content/2026-12-10_github_hive-intelligence-pr-3-jev-calibration.md",
+      "sha256": "42148c01be4278fdcf3cab8f9c0509302cc9b39e44af91d0fd4c4ec4c51229f6",
+      "source": "github",
+      "published_at": "2026-12-10",
+      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/3",
+      "title": "hive-intelligence PR #3: add per-kind Jev calibration and keep-only boilerplate"
+    },
+    {
+      "path": "content/2026-12-10_github_hive-intelligence-pr-4-decision-records.md",
+      "sha256": "835497232cbe106ab2eb90ce09a06adf048c8abdf54ff6e416079b16a04488a1",
+      "source": "github",
+      "published_at": "2026-12-10",
+      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/4",
+      "title": "hive-intelligence PR #4: reuse published decision records across ingest runs"
+    },
+    {
+      "path": "content/2026-12-10_github_hive-intelligence-pr-5-typed-card-links.md",
+      "sha256": "8e466c48477ed0d9ff18ea12de4714c50ddd109c5ddab58d98127b1f29d9e7a3",
+      "source": "github",
+      "published_at": "2026-12-10",
+      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/5",
+      "title": "hive-intelligence PR #5: add typed card links with query-ranked resolution and a link builder"
+    },
+    {
+      "path": "content/2026-12-10_github_hive-intelligence-pr-6-card-writer-placements.md",
+      "sha256": "61866bc06f87fbc132661c4560b05714068c8cfa02c35a68858466feb594945c",
+      "source": "github",
+      "published_at": "2026-12-10",
+      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/6",
+      "title": "hive-intelligence PR #6: defer unsure placements to the card writer and add card context"
+    },
+    {
+      "path": "content/2026-12-11_github_hive-intelligence-pr-7-get-asset.md",
+      "sha256": "308e6f789f07d2735f25791a80f4364a7094888b64d2b9b3a2f7b1a4b5eae8f8",
+      "source": "github",
+      "published_at": "2026-12-11",
+      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/7",
+      "title": "hive-intelligence PR #7: add get_asset tool for on-demand visual assets"
+    },
+    {
+      "path": "content/2026-12-11_github_hive-intelligence-pr-8-picture-triage.md",
+      "sha256": "7e8ebb907ad96747b4aa676e735104d2d7021b9a73a0a9748b7ebe7b487b0de7",
+      "source": "github",
+      "published_at": "2026-12-11",
+      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/8",
+      "title": "hive-intelligence PR #8: add unified reader support and local picture triage"
+    },
+    {
+      "path": "content/2026-12-11_github_hive-intelligence-pr-9-local-screenshots.md",
+      "sha256": "4d679148bc38e76208377e8c215fa1edb1f9598371eef5b96b58dc91b18fbbce",
+      "source": "github",
+      "published_at": "2026-12-11",
+      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/9",
+      "title": "hive-intelligence PR #9: read screenshots locally and fix span coordinates"
+    },
+    {
+      "path": "content/2026-12-11_github_hive-intelligence-pr-10-mysql-workbooks-pdf.md",
+      "sha256": "d6e58b794aad6dd93b56d9dcbc5ea6a88103236fa802d697c44d062d93f50936",
+      "source": "github",
+      "published_at": "2026-12-11",
+      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/10",
+      "title": "hive-intelligence PR #10: support MySQL schema workbooks and clean browser PDF exports"
     }
   ]
 }
