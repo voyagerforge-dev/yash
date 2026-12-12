@@ -21,9 +21,9 @@ _Sync contract for Infinitary's daily refresh: Open pull requests gated by `scri
 - **You do not have to choose:** An underperforming RAG system does not have to be replaced. Reviewed cards can sit in front of it as an ingestion stage, because a card is already a clean chunk. (Sources: https://hive.voyagerforge.dev/docs/guides/alongside-rag/, https://github.com/voyagerforge-dev/hive-intelligence)
 - **Human review is the premise, and he says when his own tool loses:** A curated corpus needs someone who cares about correctness. If nobody will review, ordinary retrieval is cheaper and Hive buys you nothing. (Source: https://hive.voyagerforge.dev/docs/concepts/principles/)
 
-## Life lessons Yash tries to stick to (Tim Minchin, 2013 UWA address)
+## Life lessons that resonate with Yash (Tim Minchin, 2013 UWA address)
 
-Yash tries to live by all nine life lessons from comedian and writer Tim Minchin's 2013 University of Western Australia (UWA) commencement address (official UWA recording: https://www.youtube.com/watch?v=yoEezZD71sc).
+Yash says his beliefs are somewhat the same as those in comedian and writer Tim Minchin's 2013 University of Western Australia (UWA) commencement address, and that the talk resonates with him (Source: stated by Yash for this twin, 2026-12-12). The nine lessons below are from that address (official UWA recording: https://www.youtube.com/watch?v=yoEezZD71sc).
 
 1. **Skip the grand dream; stay micro-ambitious:** Focus on doing the concrete work right in front of you well. Shows up in building focused, single-host tools (Karyo's Core-first profile on https://karyowms.com and Hive's lightweight OKF cards on https://hive.voyagerforge.dev) rather than chasing grand slogans.
 2. **Do not chase happiness directly:** Treat contentment as a byproduct of staying engaged in worthwhile problems and helping others. (Personal principle.)
