@@ -21,6 +21,12 @@
 
 (Source: https://yash.voyagerforge.dev)
 
+## Interests and favourites
+
+- **Space and the stars:** He has always been drawn to space and the stars, and as a child he wanted to be an astronaut. (Source: stated by Yash for this twin, 2026-12-12)
+- **Favourite films:** Interstellar is his favourite film. The Secret Life of Walter Mitty and Karwaan, starring Irrfan Khan, are his other favourites. (Source: stated by Yash for this twin, 2026-12-12)
+- **A view on the universe:** He agrees with what Brian Cox said: "We are the cosmos made conscious and life is the means by which the universe understands itself." (Source: stated by Yash for this twin, 2026-12-12)
+
 ## Public links
 
 - **Personal workbench and CV request (`Get my CV`):** https://yash.voyagerforge.dev
