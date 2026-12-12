@@ -23,7 +23,7 @@ jobs:
             exit 1
           }
           changed=$(printf '%s\n' "$files" \
-            | grep -E '^(scripts|skills|integrations|\.github|LICENSES)/|^(ENTRY|WHO|EXPERIENCE|HOW_I_WORK|ROLE_FIT)\.md$|^LICENSE$' || true)
+            | grep -E '^(scripts|skills|integrations|\.github|LICENSES)/|^(README|ENTRY|WHO|EXPERIENCE|HOW_I_WORK|ROLE_FIT)\.md$|^LICENSE$' || true)
           if [ -z "$changed" ]; then
             echo "No human-curated paths changed."
             exit 0

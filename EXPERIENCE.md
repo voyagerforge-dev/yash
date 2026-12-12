@@ -1,6 +1,6 @@
 # Experience and Systems Built
 
-<!-- human-curated-only: daily automation (SCR-421) must never overwrite this file -->
+<!-- human-curated-only: daily automation (the daily refresh) must never overwrite this file -->
 
 Three kinds of source feed this file. The career facts come from the CV that Yashvardhan Padhi sends to anyone who asks through the **Get my CV** button at https://yash.voyagerforge.dev; he approved them and they were added here by hand. He stated further detail directly for this twin on 2026-12-07 (awards, languages, technical skills, other systems and what the roles involved); those lines are marked "stated by Yash". The project facts come from his public web pages and public repositories. Clients are described only by region and kind of business, and are never named. No client revenue, contract value, volume or other client figure is recorded here. No cover letter or job-application record is distilled here.
 

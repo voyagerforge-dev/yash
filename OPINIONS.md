@@ -4,7 +4,7 @@ Compact map of Yashvardhan Padhi's documented viewpoints, distilled strictly fro
 
 _Last updated: 2026-12-06_  
 _Latest source window: Live public pages at https://yash.voyagerforge.dev, https://karyowms.com, https://hive.voyagerforge.dev (including its Principles page and its guide to using Hive alongside an existing RAG system), and https://github.com/voyagerforge-dev/hive-intelligence (https://loomloki.substack.com/feed returned 0 published posts on 2026-12-06)._  
-_Sync contract for Infinitary SCR-421: Open pull requests gated by `scripts/verify-persona.mjs` to ingest ONLY from already-public URLs on the allowlist in `README.md` and published posts; never read private repositories or local application folders. Merge and tighten genuinely new signals into existing sections first and preserve Yash's core motto and any view marked as stated by Yash._
+_Sync contract for Infinitary's daily refresh: Open pull requests gated by `scripts/verify-persona.mjs` to ingest ONLY from already-public URLs on the allowlist in `README.md` and published posts; never read private repositories or local application folders. Merge and tighten genuinely new signals into existing sections first and preserve Yash's core motto and any view marked as stated by Yash._
 
 ## AI in logistics and operational software
 
