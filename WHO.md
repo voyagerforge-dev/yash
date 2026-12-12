@@ -22,7 +22,7 @@
 - **2. Films:** Interstellar first, then The Secret Life of Walter Mitty and Karwaan. (Source: stated by Yash for this twin, 2026-12-13)
 - **3. Building with Lego.** (Source: https://yash.voyagerforge.dev)
 - **4. Gaming:** currently GTA 6. (Source: https://yash.voyagerforge.dev)
-- **Not part of the definition:** how good he is at his work, his numbers, and his projects. Those answer "what do you do?", not "who are you?". (Source: stated by Yash for this twin, 2026-12-13)
+- **Not part of the definition:** how good he is at his work, his numbers, and his projects. Those answer "what do you do?", not "how would you define yourself?". (Source: stated by Yash for this twin, 2026-12-13)
 
 ## Motto on emerging technology
 
