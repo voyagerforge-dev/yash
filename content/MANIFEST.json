@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-12T00:00:00Z",
+  "updated_at": "2026-12-13T00:00:00Z",
   "files": [
     {
       "path": "content/2026-12-06_site_workbench-and-motto.md",
@@ -129,6 +129,14 @@
       "published_at": "2026-12-11",
       "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/10",
       "title": "hive-intelligence PR #10: support MySQL schema workbooks and clean browser PDF exports"
+    },
+    {
+      "path": "content/2026-12-13_site_karyo-live-warehouse-preview.md",
+      "sha256": "20cff4f8b9e7d8c4f2437b99c070da7ed7bd89dc959401480f3bddacbe6338b6",
+      "source": "site",
+      "published_at": "2026-12-13",
+      "url": "https://karyowms.com",
+      "title": "Karyo Live Warehouse: a Simulated Distribution Centre (Preview)"
     }
   ]
 }

@@ -2,7 +2,7 @@
 
 Public projects, open-source repositories, releases, and public writing by Yashvardhan Padhi. Every entry cites its live public URL.
 
-_Last updated: 2026-12-12_  
+_Last updated: 2026-12-13_  
 _Sync contract for Infinitary's daily refresh: Open pull requests gated by `scripts/verify-persona.mjs` to refresh ONLY public, non-archived repositories and releases under `voyagerforge-dev` (`private: false` only) and already-public URLs from the allowlist in `README.md` (`https://yash.voyagerforge.dev`, `https://karyowms.com`, `https://hive.voyagerforge.dev`, `https://loomloki.substack.com/feed`, `https://github.com/open-knowledge-format/open-knowledge-format`). Never read private repositories or local application folders, and never remove entries marked `<!-- manual-keep -->`._
 
 ## Hive Intelligence
@@ -24,6 +24,7 @@ _Sync contract for Infinitary's daily refresh: Open pull requests gated by `scri
 - **What it is:** A self-hosted WMS built to get better and faster at his day job and to research, tinker, and play around with applying emerging tech to logistics software.
 - **Technical shape:** Kotlin on Quarkus (Java 21), PostgreSQL, 3 containers on 1 host (1.5 GB RAM to start), desktop console + handheld/phone floor scanner app, Core + 12 Admin-switched Extended capabilities (including optional Apache-2.0 slotting engine Loci), rule-based Floor Assessment, deterministic seven-stage warehouse flow model, and opt-in MCP tools where agents propose and people approve.
 - **Release 2.1.2 (site, read 2026-12-12):** Adds a Floor Assessment card on the Monitors page that names the stage under most pressure and the records behind it. It is rule-based and calls no model. An API flow model projects the floor forward before any setting changes. Outside agents reach twelve read tools, six prepare tools and three proposal tools over MCP, and every write is a proposal a person approves. The optional judgment connection ships off by default. The demo warehouse uses synthetic data.
+- **Live Warehouse (planned, read 2026-12-13):** A simulated grocery and chilled-food distribution centre, planned to run on released Karyo strictly through its public REST API, with bots that sign in with their own accounts. It is a preview: the site says the live view is not live yet. Its stated aims are to find and fix real Karyo defects and to show Floor Assessment and the judgment component reacting to outside events. (Source: https://karyowms.com)
 - *Scope note:* Independent self-hosted research project, not a commercial customer deployment.
 
 ## Homelab stories (Substack)
