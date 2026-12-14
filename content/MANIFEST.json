@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T00:00:00Z",
+  "updated_at": "2026-12-14T00:00:00Z",
   "files": [
     {
       "path": "content/2026-12-06_site_workbench-and-motto.md",
@@ -137,6 +137,22 @@
       "published_at": "2026-12-13",
       "url": "https://karyowms.com",
       "title": "Karyo Live Warehouse: a Simulated Distribution Centre (Preview)"
+    },
+    {
+      "path": "content/2026-12-14_site_hive-app-connector-and-deprecations.md",
+      "sha256": "a9031352863c1154f4187ba9f497aa1f90a424c62bee350cd75db240aa49a3ad",
+      "source": "site",
+      "published_at": "2026-12-14",
+      "url": "https://hive.voyagerforge.dev",
+      "title": "Hive Intelligence: Hive App Connector, Ingest and Next-Release Deprecations"
+    },
+    {
+      "path": "content/2026-12-14_site_karyo-local-setup-and-roadmap.md",
+      "sha256": "3845711bb4f467790883af27fb49218620bed4d461f4eb6571e07e7ab90df0d2",
+      "source": "site",
+      "published_at": "2026-12-14",
+      "url": "https://karyowms.com",
+      "title": "Karyo: 2.1.2 Image Distribution, Local Setup and Planned Work"
     }
   ]
 }
