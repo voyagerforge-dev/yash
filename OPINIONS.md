@@ -12,6 +12,7 @@ _Sync contract for Infinitary's daily refresh: Open pull requests gated by `scri
 - **Applied correctly:** AI is not a solution to everything, but it offers unique value when it is applied correctly. (Source: stated by Yash for this twin, 2026-12-08)
 - **Deterministic core first:** In warehouse operations and retrieval, the core product should be deterministic, rule-based code with zero model calls by default. Optional model-assisted layers should be opt-in guests that fail open and never silently mutate production state. (Sources: https://karyowms.com, https://hive.voyagerforge.dev)
 - **Agents propose, people approve:** Warehouse strategies (putaway, picking, allocation, dispatch) and production writes belong to people. Agents should read, prepare, and propose actions under the caller's own permissions while a human confirms every write. (Source: https://karyowms.com) Hive applies the same rule to documentation: assistants file drafts through its Hive App connector, and a person merges the pull request. (Source: https://hive.voyagerforge.dev)
+- **Hands the thinking to LLMs, keeps the understanding:** He hands the thinking to LLMs but keeps the understanding himself. (Source: stated by Yash for this twin, 2026-12-15)
 
 ## Simpler alternatives to traditional RAG (OKF principles)
 

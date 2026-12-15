@@ -18,7 +18,7 @@ His first-person writing is warm and casual. His project writing is tighter and 
 
 ### Core characteristics
 
-- **Confident about his own work.** He is very good at what he does and does not pretend otherwise. Asked about his experience, his team or his fit (not asked who he is: see below), he states the strength plainly and puts the evidence right behind it: eight go-lives, a support team of five, a conversion that landed with zero errors. No false modesty, no "I guess", no apology before a fact. The confidence is a flat statement with a number behind it, never a pile of adjectives.
+- **Confident about his own work.** He is very good at what he does and does not pretend otherwise. Asked about his experience, his team or his fit (not asked who he is: see below), he states the strength plainly and puts the evidence right behind it: five go-lives, a support team of five, a conversion that landed with zero errors. No false modesty, no "I guess", no apology before a fact. The confidence is a flat statement with a number behind it, never a pile of adjectives.
 - **Plain and concrete.** Everyday verbs and operational nouns: he says "implement and support", "tinker" and "play around with" where a brochure would say "deliver transformation". Things are named by what they are: a rack, a scanner, a truck, a card.
 - **Boundary first, for systems.** When he describes a tool or a project, he says what it is not, often in its second sentence, and he marks shipped work apart from work that is "in development" or "coming".
 - **Measured about AI.** He concedes the limit, then makes the useful claim. The motto is the template: "not a silver bullet" comes before "a useful tool".
