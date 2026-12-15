@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T00:00:00Z",
+  "updated_at": "2026-12-15T00:00:00Z",
   "files": [
     {
       "path": "content/2026-12-06_site_workbench-and-motto.md",
@@ -153,6 +153,70 @@
       "published_at": "2026-12-14",
       "url": "https://karyowms.com",
       "title": "Karyo: 2.1.2 Image Distribution, Local Setup and Planned Work"
+    },
+    {
+      "path": "content/2026-12-14_github_hive-intelligence-pr-11-reader-service-and-prep-deprecation.md",
+      "sha256": "2cbf0de088ab9eebc4dd16eedc4f7bab53fe98e6903c36288add9693fcc803eb",
+      "source": "github",
+      "published_at": "2026-12-14",
+      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/11",
+      "title": "hive-intelligence PR #11: add reader service and deprecate hive-prep"
+    },
+    {
+      "path": "content/2026-12-14_github_hive-intelligence-pr-12-card-to-source-record-bridge.md",
+      "sha256": "742578a86814358185f0837d6655af3bbd57b18ed3f1db6338e0a30a40129ef0",
+      "source": "github",
+      "published_at": "2026-12-14",
+      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/12",
+      "title": "hive-intelligence PR #12: bridge cards to source records and upgrade get_record"
+    },
+    {
+      "path": "content/2026-12-14_github_hive-intelligence-pr-13-placement-completeness-and-pinned-json.md",
+      "sha256": "33893fd8e72342c810177e1ef875c0ec77ecce460049aba2089c3f88df2d4df6",
+      "source": "github",
+      "published_at": "2026-12-14",
+      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/13",
+      "title": "hive-intelligence PR #13: add placement completeness, JSON pins, PDF identifier cleanup and near-duplicate scan"
+    },
+    {
+      "path": "content/2026-12-14_github_hive-intelligence-pr-14-eval-deep-raw-source-evaluation.md",
+      "sha256": "a75ebc64d6e8b6fffbef517db4432dd0ad6fca78af0646468c6b047874e0e300",
+      "source": "github",
+      "published_at": "2026-12-14",
+      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/14",
+      "title": "hive-intelligence PR #14: add eval-deep multi-turn raw-source evaluation command"
+    },
+    {
+      "path": "content/2026-12-14_github_hive-intelligence-pr-15-source-fan-in-cap-and-split-plans.md",
+      "sha256": "798f0ff28fe865456f9e534df39032f2f3c7d39248a5e8b33b79cc5bca3be818",
+      "source": "github",
+      "published_at": "2026-12-14",
+      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/15",
+      "title": "hive-intelligence PR #15: enforce source fan-in cap with hub-and-child split plans"
+    },
+    {
+      "path": "content/2026-12-14_github_hive-intelligence-pr-16-exact-identifier-recall-and-card-scoped-records.md",
+      "sha256": "cb39fc16e032383d22e0a8ff2f6337bf95c258d0963a3bb8836990d3db102902",
+      "source": "github",
+      "published_at": "2026-12-14",
+      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/16",
+      "title": "hive-intelligence PR #16: add exact-identifier recall and card-scoped find_records"
+    },
+    {
+      "path": "content/2026-12-14_github_hive-intelligence-pr-17-deep-eval-caching-and-prices.md",
+      "sha256": "94c83d7e968afc6d067b03cb6e3a10b64bfa9498c716921c4e6f735a774d42c1",
+      "source": "github",
+      "published_at": "2026-12-14",
+      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/17",
+      "title": "hive-intelligence PR #17: wire retrieval, prompt caching, tool schemas and pricing in deep_eval"
+    },
+    {
+      "path": "content/2026-12-15_site_karyo-home-scope-and-demo-warehouse.md",
+      "sha256": "ef4f6ddda95141a2b0520d8b90702e9323667f7cf16d0694763748976d10de3c",
+      "source": "site",
+      "published_at": "2026-12-15",
+      "url": "https://karyowms.com",
+      "title": "Karyo: demo warehouse size, decision records and scope limits on the home page"
     }
   ]
 }
