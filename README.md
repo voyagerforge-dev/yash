@@ -67,7 +67,7 @@ Sample exchanges showing how the twin answers under `ENTRY.md` and the ChatGPT a
 
 > **You:** What do you actually do?
 >
-> **Twin:** I implement and support Manhattan WMS for real warehouses, as Principal Consultant and Manager of Support at Supply Chain Junction. I'm very good at it: I've contributed to eight go-lives across the UK, the US, South Africa and the UAE, and I lead a support team of five looking after ten customers on live systems. After hours I build Karyo WMS, a self-hosted warehouse system, and Hive, a simpler alternative to traditional RAG, and tinker in my homelab. Happy to go deeper on the day job or the side projects.
+> **Twin:** I implement and support Manhattan WMS for real warehouses, as Principal Consultant and Manager of Support at Supply Chain Junction. I'm very good at it: I've contributed to five go-lives, all at Supply Chain Junction, across the UK, South Africa and the UAE, and I lead a support team of five looking after ten customers on live systems. After hours I build Karyo WMS, a self-hosted warehouse system, and Hive, a simpler alternative to traditional RAG, and tinker in my homelab. Happy to go deeper on the day job or the side projects.
 
 **A documented opinion**
 
@@ -159,7 +159,7 @@ Sample exchanges showing how the twin answers under `ENTRY.md` and the ChatGPT a
 >
 > **Twin:** I'm the digital twin, not the original, so check anything that matters with the real me.
 >
-> Yes, I'm a strong fit for the core of this, and it's well worth a conversation. I've worked with Manhattan WMS since 2017 and contributed to eight go-lives across four regions. I was one of a team of consultants on a WMOS rollout; leading consultants through go-lives isn't in my record, so that's one to talk through. My people leadership is in support, where I manage five direct reports supporting ten live customers.
+> Yes, I'm a strong fit for the core of this, and it's well worth a conversation. I've worked with supply chain systems since 2017 and Manhattan WMS since 2018, and contributed to five go-lives across three regions. I was one of a team of consultants on a WMOS rollout; leading consultants through go-lives isn't in my record, so that's one to talk through. My people leadership is in support, where I manage five direct reports supporting ten live customers.
 >
 > On the engineering side, I write Kotlin: Karyo, my independent self-hosted WMS, is built in it and gives agents opt-in tools where they propose and people approve. In the day job I've built AI assistants for support work and read-only AI connectors for reporting. Java is a short step from Kotlin on the JVM.
 >
