@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T00:00:00Z",
+  "updated_at": "2026-12-16T00:00:00Z",
   "files": [
     {
       "path": "content/2026-12-06_site_workbench-and-motto.md",
@@ -217,6 +217,94 @@
       "published_at": "2026-12-15",
       "url": "https://karyowms.com",
       "title": "Karyo: demo warehouse size, decision records and scope limits on the home page"
+    },
+    {
+      "path": "content/2026-12-15_github_hive-intelligence-pr-19-docs-rewrite.md",
+      "sha256": "acd9cee44b0ee11685bab9c5a4d1d5c0114dd5d6479492c771029cf3b8643867",
+      "source": "github",
+      "published_at": "2026-12-15",
+      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/19",
+      "title": "hive-intelligence PR #19: rewrite documentation from scratch ahead of 0.10.0"
+    },
+    {
+      "path": "content/2026-12-15_github_hive-intelligence-pr-20-hive-app-issues-folder.md",
+      "sha256": "2984a7e61602a02d9c33d67e1f0e93f65e1a912e47f0f4881de17bb0de31c403",
+      "source": "github",
+      "published_at": "2026-12-15",
+      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/20",
+      "title": "hive-intelligence PR #20: publish client issue cards under plural issues folder"
+    },
+    {
+      "path": "content/2026-12-15_github_hive-intelligence-pr-21-release-0-10-0.md",
+      "sha256": "ce8aab2320e1814422d49df65de937933314303409ed4b37cdf9d1d6a3082803",
+      "source": "github",
+      "published_at": "2026-12-15",
+      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/21",
+      "title": "hive-intelligence PR #21: release 0.10.0"
+    },
+    {
+      "path": "content/2026-12-15_github_hive-intelligence-pr-22-specialist-local-ml-layer.md",
+      "sha256": "1421ba262f2bf5d51f6f1aab6b88ba94205a98edf85a9cc5b9983a7463187e67",
+      "source": "github",
+      "published_at": "2026-12-15",
+      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/22",
+      "title": "hive-intelligence PR #22: add specialist local ML layer for text embed and NLI verify"
+    },
+    {
+      "path": "content/2026-12-15_github_hive-intelligence-pr-23-jev-key-from-environment-only.md",
+      "sha256": "6b4823e92c60578d8711caae6a90389259df1e3f349a029b17907b577932ce1c",
+      "source": "github",
+      "published_at": "2026-12-15",
+      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/23",
+      "title": "hive-intelligence PR #23: read the Jev key only from HIVE_INGEST_TYPESAFE_API_KEY"
+    },
+    {
+      "path": "content/2026-12-15_github_hive-intelligence-pr-24-verify-cards-command.md",
+      "sha256": "2402ecf28d43a9d645c084cf6f4088ce80b6887cd317190d13276ad0ef76547d",
+      "source": "github",
+      "published_at": "2026-12-15",
+      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/24",
+      "title": "hive-intelligence PR #24: add verify-cards command and verify_cards MCP tool"
+    },
+    {
+      "path": "content/2026-12-15_github_hive-intelligence-pr-25-verify-cards-false-positives.md",
+      "sha256": "2bef725c5167dee2a614f1a8f75b0cdd381a3c8440c5cb059fa8a3ed5c61e185",
+      "source": "github",
+      "published_at": "2026-12-15",
+      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/25",
+      "title": "hive-intelligence PR #25: reduce verify-cards false positives"
+    },
+    {
+      "path": "content/2026-12-16_github_hive-intelligence-pr-26-release-0-11-0.md",
+      "sha256": "b18293de9cac1f301c2f419d793bd4444e8eab4244d99a16414ed4b586dde2ee",
+      "source": "github",
+      "published_at": "2026-12-16",
+      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/26",
+      "title": "hive-intelligence PR #26: release 0.11.0"
+    },
+    {
+      "path": "content/2026-12-16_site_hive-docs-count-and-release-status.md",
+      "sha256": "9c20163d0ef5e8bd313c8d1a7d4d1e483d6a0dd8230a26d0b66bd9fc853f8789",
+      "source": "site",
+      "published_at": "2026-12-16",
+      "url": "https://hive.voyagerforge.dev",
+      "title": "Hive Intelligence: documentation count and release status on the home page"
+    },
+    {
+      "path": "content/2026-12-16_site_karyo-setup-back-office-and-modules.md",
+      "sha256": "48f48fc00d97ace8be73ad01d76e586286a823267d93e18bd4be51fd878d9b41",
+      "source": "site",
+      "published_at": "2026-12-16",
+      "url": "https://karyowms.com",
+      "title": "Karyo: local setup, Live Warehouse back office and the Extended modules"
+    },
+    {
+      "path": "content/2026-12-16_site_yash-workbench-hobbies-and-projects.md",
+      "sha256": "b9704fc0decbd0340b95a736a602e9327c50219af9add9af6e8458010171032d",
+      "source": "site",
+      "published_at": "2026-12-16",
+      "url": "https://yash.voyagerforge.dev",
+      "title": "Personal Workbench: hobbies and the project framing"
     }
   ]
 }
