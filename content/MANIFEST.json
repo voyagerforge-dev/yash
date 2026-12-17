@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T00:00:00Z",
+  "updated_at": "2026-12-17T00:00:00Z",
   "files": [
     {
       "path": "content/2026-12-06_site_workbench-and-motto.md",
@@ -305,6 +305,38 @@
       "published_at": "2026-12-16",
       "url": "https://yash.voyagerforge.dev",
       "title": "Personal Workbench: hobbies and the project framing"
+    },
+    {
+      "path": "content/2026-12-16_github_hive-intelligence-pr-27-clip-oversized-text-and-warn-on-hybrid-contradictions.md",
+      "sha256": "c9e8dd0576bbbcead44a797bef3728d503c562972e1472df7b78cbc21b3eb3b9",
+      "source": "github",
+      "published_at": "2026-12-16",
+      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/27",
+      "title": "hive-intelligence PR #27: clip oversized reader text and warn on hybrid-card contradictions"
+    },
+    {
+      "path": "content/2026-12-16_github_hive-intelligence-pr-28-release-0-11-1.md",
+      "sha256": "0b2236adc5d48a2d8c30f64dd47e76e91d6e406b52fe7ea52cc4911868785a1b",
+      "source": "github",
+      "published_at": "2026-12-16",
+      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/28",
+      "title": "hive-intelligence PR #28: release 0.11.1"
+    },
+    {
+      "path": "content/2026-12-16_github_hive-intelligence-pr-29-block-card-writes-that-fail-verify-cards.md",
+      "sha256": "44742858d791ce6364f401791943b4c942bff79726e2b4657a3a76b5e8c3f5ee",
+      "source": "github",
+      "published_at": "2026-12-16",
+      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/29",
+      "title": "hive-intelligence PR #29: block card writes that fail verify-cards defects"
+    },
+    {
+      "path": "content/2026-12-17_site_karyo-access-requests-and-reply-time.md",
+      "sha256": "587fbb2d7b6e95d02c5c66b1aa5fdb4855bb0a6422308f4b267afcecee125e6d",
+      "source": "site",
+      "published_at": "2026-12-17",
+      "url": "https://karyowms.com",
+      "title": "Karyo: repository read access and reply time on the home page"
     }
   ]
 }
