@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T00:00:00Z",
+  "updated_at": "2026-12-18T00:00:00Z",
   "files": [
     {
       "path": "content/2026-12-06_site_workbench-and-motto.md",
@@ -337,6 +337,70 @@
       "published_at": "2026-12-17",
       "url": "https://karyowms.com",
       "title": "Karyo: repository read access and reply time on the home page"
+    },
+    {
+      "path": "content/2026-12-17_github_hive-intelligence-pr-30-keep-bulk-table-records-summary-only-in-search.md",
+      "sha256": "234c631d645bf3bb26677a1b2ebc5ffe14f8f38a61ef006a1d1180f4b64fda87",
+      "source": "github",
+      "published_at": "2026-12-17",
+      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/30",
+      "title": "hive-intelligence PR #30: keep bulk table records summary-only in search"
+    },
+    {
+      "path": "content/2026-12-17_github_hive-intelligence-pr-31-release-0-11-2.md",
+      "sha256": "17396a672268c1dd06712e5cfc7b35c54e6782d3594b3fede7db55dbbecea8f1",
+      "source": "github",
+      "published_at": "2026-12-17",
+      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/31",
+      "title": "hive-intelligence PR #31: release 0.11.2"
+    },
+    {
+      "path": "content/2026-12-17_github_hive-intelligence-pr-32-prune-db-walk-and-warm-indexes-at-startup.md",
+      "sha256": "a99745753bed2afa84689f931d2c528d861f75b683b648d9f5a83c3a718aafbe",
+      "source": "github",
+      "published_at": "2026-12-17",
+      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/32",
+      "title": "hive-intelligence PR #32: prune db walk and warm indexes at startup"
+    },
+    {
+      "path": "content/2026-12-17_github_hive-intelligence-pr-33-flag-bulk-and-near-duplicate-spreadsheet-tables.md",
+      "sha256": "a79f024ec31b6d51d1f280a9ad3f93159e923a59ab7cbe73a5f83695e692d68d",
+      "source": "github",
+      "published_at": "2026-12-17",
+      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/33",
+      "title": "hive-intelligence PR #33: flag bulk and near-duplicate spreadsheet tables"
+    },
+    {
+      "path": "content/2026-12-17_github_hive-intelligence-pr-34-release-0-11-3.md",
+      "sha256": "23690c25eaa4c9d91359a489817b312787d96d4a74c983fd5dfb5f3e4d17ff37",
+      "source": "github",
+      "published_at": "2026-12-17",
+      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/34",
+      "title": "hive-intelligence PR #34: release 0.11.3"
+    },
+    {
+      "path": "content/2026-12-17_github_hive-intelligence-pr-35-watch-mcp-tasks-url-elicitation-and-file-uploads.md",
+      "sha256": "cd99b5afd61054fb0b97b8ab9670e299d5aa6c34c9db4fb17803dce53e9b0f38",
+      "source": "github",
+      "published_at": "2026-12-17",
+      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/35",
+      "title": "hive-intelligence PR #35: watch MCP Tasks, URL-mode elicitation and file uploads"
+    },
+    {
+      "path": "content/2026-12-17_github_hive-intelligence-pr-36-move-hive-mcp-servers-to-protocol-2026-07-28.md",
+      "sha256": "30869d43b4427e47369ceea6dc090f1edd8b12975c55d2f5cf78bbb0fc3fae49",
+      "source": "github",
+      "published_at": "2026-12-17",
+      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/36",
+      "title": "hive-intelligence PR #36: move the Hive MCP servers to protocol 2026-07-28"
+    },
+    {
+      "path": "content/2026-12-17_github_hive-intelligence-pr-37-decline-reason-and-card-filing-confirmation-in-chat.md",
+      "sha256": "c3afdf83edb63e10f951441154c637c8aedddbcb4ac1d906aced99e96e4936c5",
+      "source": "github",
+      "published_at": "2026-12-17",
+      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/37",
+      "title": "hive-intelligence PR #37: ask for a missing decline reason and confirm card filing in chat"
     }
   ]
 }
