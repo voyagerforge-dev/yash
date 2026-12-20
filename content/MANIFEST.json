@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T00:00:00Z",
+  "updated_at": "2026-12-20T02:02:39Z",
   "files": [
     {
       "path": "content/2026-12-06_site_workbench-and-motto.md",
@@ -401,6 +401,30 @@
       "published_at": "2026-12-17",
       "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/37",
       "title": "hive-intelligence PR #37: ask for a missing decline reason and confirm card filing in chat"
+    },
+    {
+      "path": "content/2026-12-20_site_hive-dbparse-package.md",
+      "sha256": "ae9750798df9ab1f1562a1d8a646415db0561c92a258cf0e7b20bdc28bbf17bc",
+      "source": "site",
+      "published_at": "2026-12-20",
+      "url": "https://hive.voyagerforge.dev",
+      "title": "Hive Intelligence: vf-hive-dbparse turns database schemas into cards"
+    },
+    {
+      "path": "content/2026-12-20_site_karyo-external-disruptions.md",
+      "sha256": "e3e8846092137385ffbe0bcf47ce6d8eba9c102e407902733d86630872a80c0e",
+      "source": "site",
+      "published_at": "2026-12-20",
+      "url": "https://karyowms.com",
+      "title": "Karyo: external disruptions and how Floor Assessment ranks alerts"
+    },
+    {
+      "path": "content/2026-12-20_site_karyo-receiving-and-floor-app.md",
+      "sha256": "59f22b533356c4762bce56a10cba0f9d77aeb554652f3cfc09a0cee71c7de763",
+      "source": "site",
+      "published_at": "2026-12-20",
+      "url": "https://karyowms.com",
+      "title": "Karyo: receiving rules, work inbox and the floor app offline"
     }
   ]
 }
