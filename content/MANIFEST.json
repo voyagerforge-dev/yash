@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T02:02:39Z",
+  "updated_at": "2026-12-21T02:04:23Z",
   "files": [
     {
       "path": "content/2026-12-06_site_workbench-and-motto.md",
@@ -425,6 +425,14 @@
       "published_at": "2026-12-20",
       "url": "https://karyowms.com",
       "title": "Karyo: receiving rules, work inbox and the floor app offline"
+    },
+    {
+      "path": "content/2026-12-20_github_hive-intelligence-pr-38-serve-skills-over-mcp-from-the-hive-app-and-a-corpus-skills-dir.md",
+      "sha256": "db32cdac0222f7d0feb3f09ee8059dd30ca20cac9eed62643dfa72df2c684ee2",
+      "source": "github",
+      "published_at": "2026-12-20",
+      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/38",
+      "title": "hive-intelligence PR #38: serve Skills over MCP from the Hive App and a corpus SKILLS_DIR"
     }
   ]
 }
