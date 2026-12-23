@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T02:04:23Z",
+  "updated_at": "2026-12-23T06:28:11Z",
   "files": [
     {
       "path": "content/2026-12-06_site_workbench-and-motto.md",
@@ -433,6 +433,38 @@
       "published_at": "2026-12-20",
       "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/38",
       "title": "hive-intelligence PR #38: serve Skills over MCP from the Hive App and a corpus SKILLS_DIR"
+    },
+    {
+      "path": "content/2026-12-22_github_hive-intelligence-pr-39-release-0-12-0.md",
+      "sha256": "0a00326c5913ab3a291770395cce7a14c1844d2052d34c5c4870d5746e69cd4c",
+      "source": "github",
+      "published_at": "2026-12-22",
+      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/39",
+      "title": "hive-intelligence PR #39: release 0.12.0"
+    },
+    {
+      "path": "content/2026-12-22_github_hive-intelligence-pr-40-serve-skills-with-the-mcp-2-4-0-skills-class.md",
+      "sha256": "f37083e5239463d885a40f3d0e220d43f6aab0160062929b4083b45244b88e19",
+      "source": "github",
+      "published_at": "2026-12-22",
+      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/40",
+      "title": "hive-intelligence PR #40: serve Skills with the mcp 2.4.0 Skills class"
+    },
+    {
+      "path": "content/2026-12-22_github_hive-intelligence-pr-41-keep-authlib-below-1-10-and-match-its-declared-types.md",
+      "sha256": "edc7530077dd02a4bea5ae62d953f3057bacb47885906df049648948b6c9beb1",
+      "source": "github",
+      "published_at": "2026-12-22",
+      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/41",
+      "title": "hive-intelligence PR #41: keep Authlib below 1.10 and match its declared types"
+    },
+    {
+      "path": "content/2026-12-22_github_hive-intelligence-pr-42-port-connector-oauth-server-to-authlib-1-10.md",
+      "sha256": "78a9003efc222ee313ac613cb4a0d14d624e7c7df74daef5700a65d1f294e506",
+      "source": "github",
+      "published_at": "2026-12-22",
+      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/42",
+      "title": "hive-intelligence PR #42: port connector OAuth server to Authlib 1.10"
     }
   ]
 }
