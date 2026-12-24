@@ -2,13 +2,13 @@
 
 Public projects, open-source repositories, releases, and public writing by Yashvardhan Padhi. Every entry cites its live public URL.
 
-_Last updated: 2026-12-23_  
+_Last updated: 2026-12-24_  
 _Sync contract for Infinitary's daily refresh: Open pull requests gated by `scripts/verify-persona.mjs` to refresh ONLY public, non-archived repositories and releases under `voyagerforge-dev` (`private: false` only) and already-public URLs from the allowlist in `README.md` (`https://yash.voyagerforge.dev`, `https://karyowms.com`, `https://hive.voyagerforge.dev`, `https://loomloki.substack.com/feed`, `https://github.com/open-knowledge-format/open-knowledge-format`). Never read private repositories or local application folders, and never remove entries marked `<!-- manual-keep -->`._
 
 ## Hive Intelligence
 
 - **Site:** https://hive.voyagerforge.dev
-- **Public source:** https://github.com/voyagerforge-dev/hive-intelligence (`private: false`, Apache-2.0)
+- **Public source:** https://github.com/voyagerforge-dev/hive-intelligence (`private: false`, Apache-2.0; with a synthetic fixture corpus and a walkthrough, per the site, read 2026-12-24)
 - **Format foundation:** Open Knowledge Format (OKF): https://github.com/open-knowledge-format/open-knowledge-format
 - **Current public release:** `0.9.0` on PyPI (7 Python packages, Python 3.12+, 28 cited documents and 3 policies on the site)
 - **Why it exists:** Built (like Karyo) to help Yash get better and faster at his day job, motivated by the OKF design principles: human- and agent-readable plain Markdown + YAML frontmatter, git-native PR/diff review, vendor-neutral portability with zero lock-in, first-class provenance/trust/freshness, and direct usability with AI subscriptions without API serving costs.
@@ -32,6 +32,7 @@ _Sync contract for Infinitary's daily refresh: Open pull requests gated by `scri
 - **Access and reply time (site, read 2026-12-17):** Read access to the private repository covers the source code, issues and release pages. A person answers each access request by email, usually within ten working days. (Source: https://karyowms.com)
 - **Receiving and floor app (site, read 2026-12-20):** Receiving works against an advance shipping notice or blind, with over-receipt guards, quality holds and line reversals built in. Tasks reach operators through one work inbox. When wireless drops between racks on the handheld app, tasks already held keep working and send on reconnect. (Source: https://karyowms.com)
 - **Outside shocks (site, read 2026-12-20):** The research studies how supplier short-shipments, order surges and missed carrier pickups reach the floor, through deterministic monitoring and bounded decision tools. Floor Assessment ranks open monitor alerts and scores each stage with no model, and decides nothing on its own. (Source: https://karyowms.com)
+- **Profiles and floor app (site, read 2026-12-24):** Core is the starting profile. Extended modules are switched on in Admin, one at a time or together, without reinstalling or moving data, and a module that is off stays absent from the screens. The handheld floor app shows one decision per screen, and hardware scans arrive as typed input. (Source: https://karyowms.com)
 - *Scope note:* Independent self-hosted research project, not a commercial customer deployment.
 
 ## Homelab stories (Substack)
