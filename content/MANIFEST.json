@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T06:28:11Z",
+  "updated_at": "2026-12-24T02:02:24Z",
   "files": [
     {
       "path": "content/2026-12-06_site_workbench-and-motto.md",
@@ -465,6 +465,22 @@
       "published_at": "2026-12-22",
       "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/42",
       "title": "hive-intelligence PR #42: port connector OAuth server to Authlib 1.10"
+    },
+    {
+      "path": "content/2026-12-24_site_karyo-module-switching-and-stock-journal.md",
+      "sha256": "c285f7b43cb81aa8f25234f758135bea26f66c8b9b2c90366a40d97ee4f80205",
+      "source": "site",
+      "published_at": "2026-12-24",
+      "url": "https://karyowms.com",
+      "title": "Karyo: module switching, the stock journal and floor app input"
+    },
+    {
+      "path": "content/2026-12-24_site_hive-public-repository-and-walkthrough.md",
+      "sha256": "c166f1649fcb1e5321186b28ffcc5cb1a2dde53d682f4ddf266e8a817583a198",
+      "source": "site",
+      "published_at": "2026-12-24",
+      "url": "https://hive.voyagerforge.dev",
+      "title": "Hive Intelligence: public repository contents and walkthrough"
     }
   ]
 }
