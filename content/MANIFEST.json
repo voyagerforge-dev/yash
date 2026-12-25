@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T02:02:24Z",
+  "updated_at": "2026-12-25T02:02:13Z",
   "files": [
     {
       "path": "content/2026-12-06_site_workbench-and-motto.md",
@@ -481,6 +481,14 @@
       "published_at": "2026-12-24",
       "url": "https://hive.voyagerforge.dev",
       "title": "Hive Intelligence: public repository contents and walkthrough"
+    },
+    {
+      "path": "content/2026-12-25_site_karyo-live-warehouse-operations-and-public-view.md",
+      "sha256": "72ebbe015bb1e0d69881568d7f6d947b88bac181d84483956f6c9098de68bf63",
+      "source": "site",
+      "published_at": "2026-12-25",
+      "url": "https://karyowms.com",
+      "title": "Karyo: Live Warehouse operations, public floor view and back-office reports"
     }
   ]
 }

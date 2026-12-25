@@ -2,7 +2,7 @@
 
 Public projects, open-source repositories, releases, and public writing by Yashvardhan Padhi. Every entry cites its live public URL.
 
-_Last updated: 2026-12-24_  
+_Last updated: 2026-12-25_  
 _Sync contract for Infinitary's daily refresh: Open pull requests gated by `scripts/verify-persona.mjs` to refresh ONLY public, non-archived repositories and releases under `voyagerforge-dev` (`private: false` only) and already-public URLs from the allowlist in `README.md` (`https://yash.voyagerforge.dev`, `https://karyowms.com`, `https://hive.voyagerforge.dev`, `https://loomloki.substack.com/feed`, `https://github.com/open-knowledge-format/open-knowledge-format`). Never read private repositories or local application folders, and never remove entries marked `<!-- manual-keep -->`._
 
 ## Hive Intelligence
@@ -33,6 +33,7 @@ _Sync contract for Infinitary's daily refresh: Open pull requests gated by `scri
 - **Receiving and floor app (site, read 2026-12-20):** Receiving works against an advance shipping notice or blind, with over-receipt guards, quality holds and line reversals built in. Tasks reach operators through one work inbox. When wireless drops between racks on the handheld app, tasks already held keep working and send on reconnect. (Source: https://karyowms.com)
 - **Outside shocks (site, read 2026-12-20):** The research studies how supplier short-shipments, order surges and missed carrier pickups reach the floor, through deterministic monitoring and bounded decision tools. Floor Assessment ranks open monitor alerts and scores each stage with no model, and decides nothing on its own. (Source: https://karyowms.com)
 - **Profiles and floor app (site, read 2026-12-24):** Core is the starting profile. Extended modules are switched on in Admin, one at a time or together, without reinstalling or moving data, and a module that is off stays absent from the screens. The handheld floor app shows one decision per screen, and hardware scans arrive as typed input. (Source: https://karyowms.com)
+- **Live Warehouse operations and public view (site, read 2026-12-25):** Store orders arrive in the evening and supplier trucks in the morning, on a compressed calendar where each simulated day runs in six real hours. A planned read-only public floor view would show the simulated date, business theme, order paths and aggregate incident counts, without credentials or private records. The back office would hold run traces, tickets and a findings register, and finished simulated years would publish reports. The site says this is coming, not running. (Source: https://karyowms.com)
 - *Scope note:* Independent self-hosted research project, not a commercial customer deployment.
 
 ## Homelab stories (Substack)
