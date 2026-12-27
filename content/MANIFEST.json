@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T02:02:13Z",
+  "updated_at": "2026-12-27T02:03:20Z",
   "files": [
     {
       "path": "content/2026-12-06_site_workbench-and-motto.md",
@@ -489,6 +489,22 @@
       "published_at": "2026-12-25",
       "url": "https://karyowms.com",
       "title": "Karyo: Live Warehouse operations, public floor view and back-office reports"
+    },
+    {
+      "path": "content/2026-12-27_site_hive-architecture-ingest-and-serving.md",
+      "sha256": "627c707be24092cbcd44c508f0e6e88ac795962867c7498a3db69bb6ae4b469c",
+      "source": "site",
+      "published_at": "2026-12-27",
+      "url": "https://hive.voyagerforge.dev/docs/concepts/architecture/",
+      "title": "Hive Architecture: Ingest, Records and the Serving Path"
+    },
+    {
+      "path": "content/2026-12-27_site_hive-calibration-before-claims.md",
+      "sha256": "93f0fb8943bce17b484238c64622667092c02eeefcfab007b15c251f28ac9f73",
+      "source": "site",
+      "published_at": "2026-12-27",
+      "url": "https://hive.voyagerforge.dev/docs/guides/calibrating-the-semantic-layer/",
+      "title": "Hive Calibration: Measure the Semantic Layer Before Claiming It Helps"
     }
   ]
 }
