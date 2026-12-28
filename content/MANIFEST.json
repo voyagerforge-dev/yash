@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T02:03:20Z",
+  "updated_at": "2026-12-28T02:03:31Z",
   "files": [
     {
       "path": "content/2026-12-06_site_workbench-and-motto.md",
@@ -505,6 +505,38 @@
       "published_at": "2026-12-27",
       "url": "https://hive.voyagerforge.dev/docs/guides/calibrating-the-semantic-layer/",
       "title": "Hive Calibration: Measure the Semantic Layer Before Claiming It Helps"
+    },
+    {
+      "path": "content/2026-12-28_site_hive-engine-distribution.md",
+      "sha256": "7c07b6ef362df6148538331a6357db90fd51cef1255c463cc813c1209582c0c6",
+      "source": "site",
+      "published_at": "2026-12-28",
+      "url": "https://hive.voyagerforge.dev/docs/architecture/engine-distribution/",
+      "title": "Hive Intelligence: how the engine is distributed and released"
+    },
+    {
+      "path": "content/2026-12-28_site_hive-cards-and-corrections.md",
+      "sha256": "149837e66dfd201dc977dd8672212a176885eb8439ada3eb684a06597f2c4bf3",
+      "source": "site",
+      "published_at": "2026-12-28",
+      "url": "https://hive.voyagerforge.dev/docs/concepts/cards/",
+      "title": "Hive Intelligence: the OKF card format, card types and corrections"
+    },
+    {
+      "path": "content/2026-12-28_site_hive-serving-cards-trust-boundary.md",
+      "sha256": "e2df3347fcc683793ff64ec821ae710d42f445275ed4cd88f9ed99eae26fcf45",
+      "source": "site",
+      "published_at": "2026-12-28",
+      "url": "https://hive.voyagerforge.dev/docs/guides/serving-cards/",
+      "title": "Hive Intelligence: serving cards and the trust boundary"
+    },
+    {
+      "path": "content/2026-12-28_site_hive-home-page-counts-and-engine-version.md",
+      "sha256": "c5dc79c0f722f9d1e486b5e12d14329bca6a94bb9fabac1c5c4fae2b0cd4744a",
+      "source": "site",
+      "published_at": "2026-12-28",
+      "url": "https://hive.voyagerforge.dev",
+      "title": "Hive Intelligence: documentation count and engine version on the home page (updated)"
     }
   ]
 }
