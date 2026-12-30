@@ -21,7 +21,7 @@ The engineering principles below are grounded in Yashvardhan Padhi's publicly pu
 
 ## Documented and verified as it actually behaves
 
-- **Evidence-cited documentation, defects included:** Karyo 2.1.1 ships with 163 documents and 67 decision records each cited to code, including known defects. Hive ships with 31 cited doc pages and `hivegen-citation-lint` verifying that cards cite exact source records. (Sources: https://karyowms.com, https://hive.voyagerforge.dev, https://github.com/voyagerforge-dev/hive-intelligence)
+- **Evidence-cited documentation, defects included:** Karyo 2.1.1 ships with 163 documents and 67 decision records each cited to code, including known defects. Hive ships with 20 cited doc pages and `hivegen-citation-lint` verifying that cards cite exact source records. (Sources: https://karyowms.com, https://hive.voyagerforge.dev, https://github.com/voyagerforge-dev/hive-intelligence)
 
 ## AI-backed workflows: how the side projects ship beside a full-time job
 
