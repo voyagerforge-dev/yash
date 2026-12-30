@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T02:03:45Z",
+  "updated_at": "2026-12-30T02:04:01Z",
   "files": [
     {
       "path": "content/2026-12-06_site_workbench-and-motto.md",
@@ -569,6 +569,46 @@
       "published_at": "2026-12-29",
       "url": "https://hive.voyagerforge.dev/docs/guides/evaluating-a-corpus/",
       "title": "Hive Intelligence: evaluating a corpus with run_eval and eval-deep"
+    },
+    {
+      "path": "content/2026-12-30_site_hive-app-reference-tools-and-review-limits.md",
+      "sha256": "1705d8553009a7c64067651829e310344cc562bae7125709bfec0da597278d87",
+      "source": "site",
+      "published_at": "2026-12-30",
+      "url": "https://hive.voyagerforge.dev/docs/reference/hive-app/",
+      "title": "Hive Intelligence: Hive App reference, its tools and review limits"
+    },
+    {
+      "path": "content/2026-12-30_site_hive-ingest-reference-tools-and-safety-rules.md",
+      "sha256": "a568cf0bcfb836bf6841c136424501bbe1d0d49cd3e1c511281b9a2d9d2627fc",
+      "source": "site",
+      "published_at": "2026-12-30",
+      "url": "https://hive.voyagerforge.dev/docs/reference/hive-ingest/",
+      "title": "Hive Intelligence: hive-ingest reference, its tools and safety rules"
+    },
+    {
+      "path": "content/2026-12-30_site_hive-roadmap-open-directions-and-limits.md",
+      "sha256": "11a655c395a666c1e886442902fd472eb7805b28d11575d48ce30c5f44fe70f1",
+      "source": "site",
+      "published_at": "2026-12-30",
+      "url": "https://hive.voyagerforge.dev/docs/project/roadmap/",
+      "title": "Hive Intelligence: roadmap, open directions and what Hive leaves out"
+    },
+    {
+      "path": "content/2026-12-30_site_hive-governance-maintainers-and-releases.md",
+      "sha256": "565e5f3c6b83d3f66220ac94cd50e1963d3297dbdb2d402e623f80e9894a1864",
+      "source": "site",
+      "published_at": "2026-12-30",
+      "url": "https://hive.voyagerforge.dev/docs/project/governance/",
+      "title": "Hive Intelligence: governance, maintainer limits and release rules"
+    },
+    {
+      "path": "content/2026-12-30_site_hive-support-scope-and-help.md",
+      "sha256": "9d9fffab7809b321480215f45a6ba30ea990e1f19e32da14c75bed10808a1c14",
+      "source": "site",
+      "published_at": "2026-12-30",
+      "url": "https://hive.voyagerforge.dev/docs/project/support/",
+      "title": "Hive Intelligence: support scope and where to get help"
     }
   ]
 }
