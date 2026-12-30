@@ -117,12 +117,12 @@ Every line restates facts recorded in this file, `PROJECTS.md` or `HOW_I_WORK.md
 - **Documentation discipline:** 163 documents and 67 decision records at 2.1.1, each cited to code, known defects included.
 - *Scope note:* Independent self-hosted research project, not a commercial customer deployment. Source repository is private; read access is granted by request via https://karyowms.com/access/.
 
-### Hive Intelligence (v0.9.0 on PyPI, Apache-2.0, public source)
+### Hive Intelligence (v0.12.0 on PyPI, Apache-2.0, public source)
 *Sources: https://hive.voyagerforge.dev, https://github.com/voyagerforge-dev/hive-intelligence, https://github.com/open-knowledge-format/open-knowledge-format, and https://yash.voyagerforge.dev*
 
 - Open-source alternative to traditional RAG built (like Karyo) to help Yash get better and faster at his day job. He has said it was inspired by Google's OKF cards (stated by Yash for this twin, 2026-12-07). It is grounded in the **Open Knowledge Format (OKF)** principles (https://github.com/open-knowledge-format/open-knowledge-format): plain Markdown + YAML frontmatter readable by both humans and agents without proprietary SDKs, version-controlled in git with PR/diff/review workflows, portable and lock-in free, and carrying first-class provenance, trust tiers, and freshness signals.
 - Simple to understand, operate, and create; usable directly with AI subscriptions without paying API costs.
-- **Architecture:** Python across 7 PyPI packages (`hive-prep`, `hive-gen`, `hive-dbparse`, `hive-serve`, `hive-app`, and more; 31 cited doc pages). Turns documentation into human-reviewed, git-versioned OKF concept cards served over REST and MCP read doors.
+- **Architecture:** Python across 9 PyPI packages (`hive-prep`, `hive-gen`, `hive-dbparse`, `hive-serve`, `hive-app`, and more; 20 cited doc pages). Turns documentation into human-reviewed, git-versioned OKF concept cards served over REST and MCP read doors.
 - **Deterministic retrieval:** Retrieves and ranks cards without generating answers; zero vector index, zero embeddings, and zero model calls at serving time by default (an optional off-by-default System One layer only reorders candidates and fails open). Corrections overlay original cards in the open via PRs merged by a person (`hive-app`).
 
 ### Other side projects (stated by Yash for this twin, 2026-12-07)
