@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T02:04:01Z",
+  "updated_at": "2026-12-31T02:02:05Z",
   "files": [
     {
       "path": "content/2026-12-06_site_workbench-and-motto.md",
@@ -609,6 +609,22 @@
       "published_at": "2026-12-30",
       "url": "https://hive.voyagerforge.dev/docs/project/support/",
       "title": "Hive Intelligence: support scope and where to get help"
+    },
+    {
+      "path": "content/2026-12-31_site_hive-gen-reference-scripts-and-citation-lint.md",
+      "sha256": "a474223162a9d4c4ccce7e2dc5c86114ba59e886396b2900ffd2695868845d47",
+      "source": "site",
+      "published_at": "2026-12-31",
+      "url": "https://hive.voyagerforge.dev/docs/reference/hive-gen/",
+      "title": "Hive Intelligence: hive-gen reference, its scripts and citation lint"
+    },
+    {
+      "path": "content/2026-12-31_site_hive-diagram-style.md",
+      "sha256": "f26ccc02bccbe332218b476f45100b86a7e113ad2f9092e75484aafa410b26a8",
+      "source": "site",
+      "published_at": "2026-12-31",
+      "url": "https://hive.voyagerforge.dev/docs/reference/diagram-style/",
+      "title": "Hive Intelligence: diagram style and the checks that enforce it"
     }
   ]
 }
