@@ -196,7 +196,24 @@ const clientFigurePatterns = [
   { label: "Client figure (store count or volume)", re: /\b\d[\d,.]*\s?(?:k|m|bn|million|billion|thousand)?\+?\s+(?:stores|shops|outlets|branches|units|skus|order\s+lines|orders|cartons|pallets|parcels|shipments|employees|warehouses|distribution\s+centres)\b/i },
 ];
 
-// 4c) Client guard, names: every text file is checked against the private denylist. A match is
+// 4c) Job-result guard: no percentage or speed-up figure (how a metric moved, how much faster
+//     something runs) is published for a job. A pattern cannot read meaning, so every such figure is
+//     refused unless its line names a side project and says nothing about a job. URLs are ignored, so a
+//     project link cannot vouch for a figure
+const resultFigurePattern = /\d\s?(?:%|percent\b|per\s+cent\b)|\d\s?(?:[x×]|times)\s+(?:faster|quicker|slower|fewer|less|more)\b|\d-fold\b/i;
+const sideProjectPattern = /\b(?:Karyo|Hive|Loci|Laya|Jev|Arthashastra|homelab)\b/i;
+const jobPattern = /\b(?:Supply\s+Chain\s+Junction|SCJ|employer|day\s+job|go-lives?|Manhattan|tickets?|severity|waves?|deselection|QC|support\s+team|direct\s+reports|customers?)\b/i;
+
+function checkResultFigures(text, rel) {
+  text.split("\n").forEach((line, index) => {
+    const prose = line.replace(/https?:\/\/[^\s)>`"'\]]+/gi, "");
+    if (resultFigurePattern.test(prose) && (!sideProjectPattern.test(prose) || jobPattern.test(prose))) {
+      errors.push(`Job result figure found in ${rel} line ${index + 1}: only a line about a side project may state a percentage or speed-up`);
+    }
+  });
+}
+
+// 4d) Client guard, names: every text file is checked against the private denylist. A match is
 //     reported by entry number and line, never by name, because CI logs are public
 function loadClientDenylist() {
   let raw = process.env.PERSONA_CLIENT_DENYLIST || "";
@@ -262,6 +279,7 @@ for (const file of allFiles) {
         errors.push(`${check.label} found in ${rel}`);
       }
     }
+    checkResultFigures(unquoted, rel);
   }
 }
 

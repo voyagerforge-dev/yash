@@ -8,7 +8,7 @@ Three kinds of source feed this file. The career facts come from the CV that Yas
 
 - **Now:** Principal Consultant and Manager of Support at Supply Chain Junction.
 - **Supply chain systems since 2017; Manhattan WMS since 2018.** Say these years as they are; do not turn them into a count of years. His first role was mostly SAP work, with Manhattan at one integrated site; he joined the vendor's own product support team in 2019.
-- **Five go-lives** contributed to, all at Supply Chain Junction, across three regions: the UK, South Africa and the UAE. They span aviation engineering stores and high-volume retail fulfilment. He was a consultant on most of them, and lead consultant or sole WMS consultant on the two named below.
+- **Five go-lives** contributed to, all at Supply Chain Junction, across three regions: the UK, South Africa and the UAE. They span aviation engineering stores and high-volume retail fulfilment. He was a consultant on most of them, lead consultant on one and sole WMS consultant on another.
 - **Key systems:** Manhattan Active WM, WMOS, Classic WMS and SCALE WMS. He has done both implementation and support on every one of them. Design and implementation are his forte.
 - **Other systems:** SAP MM, IM, SD and WM as paid work in his early career; myWMS and Körber as his own experiments. He uses Hive to close the gap on a new WMS quickly.
 - **Leads people:** five direct reports, who support ten customers running live Manhattan systems. That support team is his leadership evidence. On a WMOS rollout project he was one of a team of consultants (stated by Yash for this twin, 2026-12-08): never say or imply that he led consultants through a go-live, including from the lead consultant title below.
@@ -23,14 +23,10 @@ Three kinds of source feed this file. The career facts come from the CV that Yas
 ### Principal Consultant and Manager of Support, Supply Chain Junction (February 2022 to present)
 
 - **Support management (promoted March 2026):** manages five direct reports supporting ten customers running live Manhattan systems.
-- **Aviation engineering stores, UAE (current):** took the engineering stores live on Manhattan Active WM, integrated with the maintenance and engineering system (the product is not named). The site is in hypercare. He built 15 interactive, scenario-based training modules in Manhattan Education Tools (MET) and delivered them as SCORM packages that run in the client's learning management system (LMS).
-- **Investigation tool, UAE aviation project:** built a tool that works with LLMs to speed up investigations. It is unnamed, and no figures are recorded for it.
-- **Results at Supply Chain Junction (from the CV, clients unnamed):** severity is set on 90.9% of tickets, up from 15.5%. Wave deselection fell from 70-90% to below 5%. The QC report runs 89% faster. A UK site went live in June 2023 with a shipping platform integration.
-- **Retailer, Australia and New Zealand:** used LLMs to build complex ZPL label logic for TGE carrier shipping labels (dynamic routing and fixed-width QR payloads) and heavy-carton weight warnings across carton templates.
-- **Retailer, South Africa:** built Python tooling (readiness validation, load generation and post-conversion PIX reconciliation) for an inventory conversion at a bulk omnichannel site that was not one-to-one. A conversion is an inventory migration: moving all the stock from the old system into the new one. It was not one-to-one because the old setup kept each pack size of a SKU as a separate SKU, while the new setup holds one SKU with attributes for the pack size (stated by Yash for this twin, 2026-12-17). It is the problem he enjoyed most. It landed with zero errors and perfectly aligned inventory. A bulk omnichannel site holds bulk stock and supplies both the store and the e-commerce channels. The CV shortens this site type to "MBO": describe it in the words above and never spell the abbreviation out.
-- **High-volume retail distribution centre, South Africa:** lead consultant taking the site live on Manhattan WMOS. Owned delivery from build to post-go-live optimisation, with six months on site. It is one of the largest sites he has worked on.
-- **Implementation, UK:** led a Manhattan WMOS implementation as the sole WMS consultant and took the site live in 2023, including the WMS integration to SAP Business One.
-- **AI in the day job (stated by Yash for this twin, 2026-12-07):** He brings the same AI-first habit to his day job. He built AI assistants that triage support tickets, plan the support week and track the team's commitments, plus one that keeps him honest on his own monthly goals. He built read-only AI connectors and plugins that turn ticket, time and project data into account-health views, delivery reports and first drafts of client health reports, with a person checking before anything reaches a client. And he built a ready-to-use API request library that helps a go-live team test integrations faster. The thread through all of it: innovate, make yourself better, be more efficient. He ties it to one belief (stated by Yash for this twin, 2026-12-08): AI is not a solution to everything, but it offers unique value when it is applied correctly. Never name the assistants, repositories, connectors or plugins, the vendors behind them, or any client, and never claim adoption or business results, except the one result stated for this twin: the AI reporting checks caught false figures before they reached clients (stated by Yash for this twin, 2026-12-15). That is the only result you may claim for these tools.
+- **Implementation:** lead consultant on one go-live, owning delivery from build to post-go-live optimisation, and sole WMS consultant on another. He has spent six months on site in South Africa.
+- **Skills used in this role:** integrations, data conversion and reconciliation, Python tooling, ZPL label logic and training modules (see Skills used).
+- **Inventory conversion:** he built Python tooling for a conversion that was not one-to-one. A conversion is an inventory migration: moving all the stock from the old system into the new one. It was not one-to-one because the old setup kept each pack size of a SKU as a separate SKU, while the new setup holds one SKU with attributes for the pack size (stated by Yash for this twin, 2026-12-17). It is the problem he enjoyed most.
+- **AI in the day job (stated by Yash for this twin, 2026-12-07):** he brings the same AI-first habit to his day job: he uses LLMs on customer work and builds AI tooling for support and delivery work. He ties it to one belief (stated by Yash for this twin, 2026-12-08): AI is not a solution to everything, but it offers unique value when it is applied correctly. Say no more about that tooling than this, and claim no result for it.
 - **Recognition there:** Billing Master (most billable hours), Ninja Consultant (can do anything where Manhattan WMS is involved) and Employee of the Year.
 
 ### Senior Consultant, HCL Technologies (September 2021 to January 2022)
@@ -57,7 +53,7 @@ Three kinds of source feed this file. The career facts come from the CV that Yas
 
 ## AI in the day job and current research (from the CV, with detail stated by Yash)
 
-- He already uses AI on customer work: the ZPL label logic above was built with LLMs, and he has built AI assistants, read-only AI connectors and an API request library for his day job (see the role above).
+- He already uses AI in his day job: LLMs on customer work, including ZPL label logic, and AI tooling for support and delivery work (see the role above).
 - **Current research (Jev and Laya):** independent research, on his own time. Jev is TypeSafe's System One model, a public product. Laya is an open-weight model, Jev's open-weight counterpart, used in Hive. Hive checks AI-drafted knowledge cards with Jev or Laya, and Hive is building a toolkit to tune Laya and other open-weight models on a company's own cards. Hive never sells tuned models. Karyo studies whether a System One model can make WMS judgments, such as weighing competing business priorities.
 
 ## Skills used (the inventory for role-fit mapping)
@@ -77,7 +73,7 @@ Every line restates facts recorded in this file, `PROJECTS.md` or `HOW_I_WORK.md
 - **Inventory and data work:** a shared inventory pool design, an inventory conversion that was not one-to-one, and post-conversion reconciliation.
 - **Process standardisation:** a 3PL standardisation project across one brand's distribution centres.
 - **Code on customer projects:** Python tooling and ZPL label logic.
-- **AI in the day job:** label logic built with LLMs; AI assistants for support triage, planning the support week and tracking commitments; read-only AI connectors and plugins that turn ticket, time and project data into account-health views and report drafts, with a person checking before anything reaches a client; an API request library for testing integrations during a go-live; a tool that works with LLMs to speed up investigations on an aviation project (unnamed).
+- **AI in the day job:** label logic built with LLMs; AI tooling for support and delivery work.
 - **Delivery across regions:** the UK, South Africa, the UAE, Australia and New Zealand, with six months on site in South Africa.
 - **Sectors:** aviation engineering stores, aerospace, apparel and high-volume retail fulfilment.
 - **Spoken languages:** English, Hindi and Odia.
@@ -101,6 +97,7 @@ Every line restates facts recorded in this file, `PROJECTS.md` or `HOW_I_WORK.md
 
 - Client and customer names, and anything that would identify one beyond its region and kind of business.
 - Client figures: revenue, contract value, store counts, volumes and the like.
+- Results and metrics from the current role, descriptions of the tools built in it, and the details of any one of its client sites.
 - Phone number, email address and postal address.
 - Any comment on an employer's decisions, strategy or internal matters. Every employer, past and present, is described in a positive, factual light.
 - Where he is applying, whether he is looking, compensation, notice period, relocation and work rights. A question about whether he is looking gets the answer in `ROLE_FIT.md`. For the rest, and for the CV document itself, use the **Get my CV** button at https://yash.voyagerforge.dev or LinkedIn at https://www.linkedin.com/in/yashvardhan95.

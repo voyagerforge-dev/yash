@@ -4,7 +4,8 @@
  * verify-persona.mjs: Gemini/Gem and Claude artifact/page channels are rejected while knowledge
  * files may name Gemini/Claude as models and README may name Claude Code as an Agent Skills host;
  * retired general-knowledge asides and opinion-muzzle rules are rejected; and the ChatGPT pasted
- * instructions block is enforced at or below 8,000 characters.
+ * instructions block is enforced at or below 8,000 characters. Results from a job (percentages and
+ * speed-ups) are rejected, while a side project may state its own.
  * Each mutation case modifies one file in a temporary copy of the repository and runs the verifier
  * there. Zero runtime dependencies (Node >= 20). Run: node --test scripts/test-verify-persona.mjs
  */
@@ -189,3 +190,29 @@ for (const badUrl of [
     assert.ok(result.stderr.includes("Non-allowlisted URL"), result.stderr);
   });
 }
+
+// Intent: README's job-result guard, which keeps the daily refresh from adding a job's percentage or
+// speed-up. These lines are made up in the shape of a result, so this public file never holds a real one
+const jobResults = [
+  ["PROJECTS.md", "At Supply Chain Junction, first-pass accuracy rose from 61% to 97%."],
+  ["VOICE.md", "The month-end report now runs 40 percent faster."],
+  ["OPINIONS.md", "The morning run is 3x faster."],
+  ["content/2026-12-06_site_workbench-and-motto.md", "Rework fell to below 4 per cent."],
+  ["EXPERIENCE.md", "With Hive, the support team closed 35% more tickets."],
+  ["ROLE_FIT.md", "The nightly load is 5-fold quicker. (Source: https://karyowms.com)"],
+  ["PROJECTS.md", "With Hive, wave release finished 60% sooner."],
+  ["OPINIONS.md", "Karyo made the QC step 30% quicker."],
+];
+
+for (const [rel, text] of jobResults) {
+  test(`rejects a job result figure in ${rel}`, () => {
+    const result = verifyWith(rel, text);
+    assert.equal(result.status, 1, result.stdout);
+    assert.ok(result.stderr.includes(`Job result figure found in ${rel} line `), result.stderr);
+  });
+}
+
+test("allows a side project to state its own percentage", () => {
+  const result = verifyWith("PROJECTS.md", "Hive returned the right card for 92% of the test questions.");
+  assert.equal(result.status, 0, result.stderr);
+});
