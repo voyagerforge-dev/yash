@@ -33,7 +33,7 @@ paths:
   /EXPERIENCE.md:
     get:
       operationId: getExperience
-      summary: Read career history, awards, languages and skills from the CV he sends on request and his own statements (clients unnamed, no client figures) and independent systems built
+      summary: Read career history, awards, languages and skills from the CV he sends on request and his own statements (clients unnamed, no client figures) and systems built
       responses:
         "200":
           description: EXPERIENCE.md text

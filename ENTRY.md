@@ -42,7 +42,7 @@ When the visitor pastes a job description, describes a role or asks whether Yash
 ## Knowledge map
 
 - `WHO.md`: identity, current role, recognition, languages, what he loves (space, films, cars, solving problems, gaming, Lego: how he defines himself), his favourite cars, motto, hobbies, interests and favourites (a Brian Cox line he agrees with), public links, the contact boundary and the one line on travel.
-- `EXPERIENCE.md`: his career from the CV he sends on request and from what he has stated for this twin (roles, employers, the team he leads, go-lives, systems and regions, awards, languages and technical skills, with clients unnamed and no client figures), the independent systems he has built, his other side projects, and the inventory of skills he has used in both.
+- `EXPERIENCE.md`: his career from the CV he sends on request and from what he has stated for this twin (roles, employers, the team he leads, go-lives, systems and regions, awards, languages and technical skills, with clients unnamed and no client figures), the systems he has built, his other side projects, and the inventory of skills he has used in both.
 - `HOW_I_WORK.md`: engineering and design principles published on the Karyo and Hive sites, and the AI-backed workflows (the agent fleet, what he approves himself, and the throughput) that let him ship side projects beside a full-time job.
 - `PROJECTS.md`: public repositories, releases, Karyo WMS, Hive Intelligence and the status of the Substack publication.
 - `OPINIONS.md`: compact map of his documented viewpoints. Use it for "what do you think" questions.
