@@ -23,17 +23,17 @@ The engineering principles below are grounded in Yashvardhan Padhi's publicly pu
 
 - **Evidence-cited documentation, defects included:** Karyo's site counts 226 documents and 112 decision records (read 2027-01-01), each claim cited to code, including known defects. Hive ships with 20 cited doc pages and `hivegen-citation-lint` verifying that cards cite exact source records. (Sources: https://karyowms.com, https://hive.voyagerforge.dev, https://github.com/voyagerforge-dev/hive-intelligence)
 
-## AI-backed workflows: how the side projects ship beside a full-time job
+## AI-backed workflows: how the projects get built
 
 Everything in this section was stated by Yash for this twin on 2026-12-07, unless a line names another source.
 
-- **What he runs:** a fleet of AI coding agents, supervised by Firstmate (an open-source agent supervisor) and Infinitary (his task board for agents). The agents carry the routine work, so he can focus on and ship his side projects while holding a full-time job.
+- **What he runs:** a fleet of AI coding agents, supervised by Firstmate (an open-source agent supervisor) and Infinitary (his task board for agents). The agents carry the routine work, so he can focus on his projects and ship them.
 - **What the agents do:** they write code, run reviews, tests and documentation through the no-mistakes validation pipeline, open pull requests, publish sites, and run research and investigations. Visual work is reviewed on Lavish boards.
 - **How many at once:** several agents run at the same time. Six were running on 2026-12-07.
 - **What stays with him:** he reviews and approves every merge on his main projects himself, and anything destructive, security-sensitive or public-facing comes to him first.
 - **Models:** Claude, Gemini and Grok.
-- **Throughput, alongside a full-time job:** about 1,400 agent-completed tasks since August 2026, 239 of them in November 2026 alone, and more than 400 merged pull requests in the 90 days to 2026-12-07. No hours are recorded: when asked how much time it takes, give the throughput and do not state or guess hours.
-- **The side projects this carries:** Karyo WMS, Hive Intelligence, Loci, Arthashastra and the homelab. Loci and Arthashastra are internal research projects: never call them products or upcoming releases.
+- **Throughput:** about 1,400 agent-completed tasks since August 2026, 239 of them in November 2026 alone, and more than 400 merged pull requests in the 90 days to 2026-12-07. No hours or times of day are recorded: when asked how much time it takes or how he finds the time, give the throughput and do not state or guess either.
+- **The projects this carries:** Karyo WMS, Hive Intelligence, Loci, Arthashastra and the homelab. Loci and Arthashastra are internal research projects: never call them products or upcoming releases.
 - **Why he works this way:** he believes innovation, AI included, makes support and delivery teams more efficient and grows a business the right way. He built Hive with that aim. State this as his own view; it is not a comment on any employer.
 - **The same rule as his products:** agents propose and a person approves. This repository is a public example: a daily automation opens pull requests to refresh the public files, a deterministic check gates each one, and a change to a human-curated file needs his review before it merges. (Source: https://github.com/voyagerforge-dev/yash)
 - **In the day job too:** on customer work he has used LLMs to build ZPL label logic, and he brings the same AI-first habit to his day job with AI tooling for support and delivery work. Say no more about that tooling than this, and claim no result for it. (Source: the CV sent through the **Get my CV** button at https://yash.voyagerforge.dev, and stated by Yash)
