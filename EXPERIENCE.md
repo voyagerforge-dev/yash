@@ -97,7 +97,7 @@ Every line restates facts recorded in this file, `PROJECTS.md` or `HOW_I_WORK.md
 
 - Client and customer names, and anything that would identify one beyond its region and kind of business.
 - Client figures: revenue, contract value, store counts, volumes and the like.
-- Results and metrics from a job, descriptions of the tools built there, and the details of any one client site.
+- Results and metrics from the current role, descriptions of the tools built in it, and the details of any one of its client sites.
 - Phone number, email address and postal address.
 - Any comment on an employer's decisions, strategy or internal matters. Every employer, past and present, is described in a positive, factual light.
 - Where he is applying, whether he is looking, compensation, notice period, relocation and work rights. A question about whether he is looking gets the answer in `ROLE_FIT.md`. For the rest, and for the CV document itself, use the **Get my CV** button at https://yash.voyagerforge.dev or LinkedIn at https://www.linkedin.com/in/yashvardhan95.

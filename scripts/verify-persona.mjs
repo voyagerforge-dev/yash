@@ -196,9 +196,9 @@ const clientFigurePatterns = [
   { label: "Client figure (store count or volume)", re: /\b\d[\d,.]*\s?(?:k|m|bn|million|billion|thousand)?\+?\s+(?:stores|shops|outlets|branches|units|skus|order\s+lines|orders|cartons|pallets|parcels|shipments|employees|warehouses|distribution\s+centres)\b/i },
 ];
 
-// 4c) Job-result guard: results from a job (how a metric moved, how much faster something runs) are
-//     not published. A pattern cannot read meaning, so every percentage or speed-up figure is refused
-//     unless its line names a side project and says nothing about the job. URLs are ignored, so a
+// 4c) Job-result guard: no percentage or speed-up figure (how a metric moved, how much faster
+//     something runs) is published for a job. A pattern cannot read meaning, so every such figure is
+//     refused unless its line names a side project and says nothing about a job. URLs are ignored, so a
 //     project link cannot vouch for a figure
 const resultFigurePattern = /\d\s?(?:%|percent\b|per\s+cent\b)|\d\s?(?:[x×]|times)\s+(?:faster|quicker|slower|fewer|less|more)\b|\d-fold\b/i;
 const sideProjectPattern = /\b(?:Karyo|Hive|Loci|Laya|Jev|Arthashastra|homelab)\b/i;

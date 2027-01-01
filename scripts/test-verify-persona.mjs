@@ -191,9 +191,8 @@ for (const badUrl of [
   });
 }
 
-// Intent: the owner asked for their employer's results to leave this repository and for the verifier
-// to refuse such figures, so the daily refresh cannot add them back. The lines below have the shape
-// of a job result without repeating one
+// Intent: README's job-result guard, which keeps the daily refresh from adding a job's percentage or
+// speed-up. These lines are made up in the shape of a result, so this public file never holds a real one
 const jobResults = [
   ["PROJECTS.md", "At Supply Chain Junction, first-pass accuracy rose from 61% to 97%."],
   ["VOICE.md", "The month-end report now runs 40 percent faster."],

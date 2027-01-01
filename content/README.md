@@ -21,7 +21,7 @@ Examples:
    - Public project sites: `https://karyowms.com` and `https://hive.voyagerforge.dev`
    - Tim Minchin's 2013 UWA address (official UWA video): `https://www.youtube.com/watch?v=yoEezZD71sc`
    - Contact link only: `https://www.linkedin.com/in/yashvardhan95`
-2. **Hard exclusion of private material:** the daily refresh must have **zero filesystem or git access** to any local private repository (never read CVs, cover letters, application folders, target company lists, or unpublished drafts). Even from a public page, never ingest results from a job, descriptions of the tools built there or the details of one client site.
+2. **Hard exclusion of private material:** the daily refresh must have **zero filesystem or git access** to any local private repository (never read CVs, cover letters, application folders, target company lists, or unpublished drafts). Even from a public page, never ingest results from the current role, descriptions of the tools built in it or the details of one of its client sites.
 3. **Mandatory URL citation:** Every ledger file must include the exact live public `Source:` URL and publish date at the top.
 4. Recompute SHA-256 hashes and update `content/MANIFEST.json`.
 5. Tighten/merge any genuinely new public signal into `OPINIONS.md` and `VOICE.md` without bloating them.
