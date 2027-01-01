@@ -104,14 +104,14 @@ Every line restates facts recorded in this file, `PROJECTS.md` or `HOW_I_WORK.md
 
 ## Independent Systems Built (Publicly Documented)
 
-### Karyo WMS (v2.1.1 released, Apache-2.0)
+### Karyo WMS (v2.1.2 released, Apache-2.0)
 *Source: https://karyowms.com and https://yash.voyagerforge.dev*
 
 - Self-hosted warehouse management system built to get better and faster at his day job and to research, tinker, and play around with applying emerging tech to logistics software.
 - **Stack and footprint:** Kotlin on Quarkus, Java 21, Gradle modules, one PostgreSQL schema, 3 containers on 1 host, starting within 1.5 GB memory (no Kubernetes, no message broker, no cache service required).
 - **Functional scope:** Two surfaces (desktop console for Operations Control, Floor view, warehouse setup, orders, exceptions, work inbox; handheld/phone floor scanner app with offline tolerance for claimed tasks). Core flows cover receiving, putaway, stock and counts, picking, packing, manual shipping, replenishment, reporting, webhooks, and documents, plus 12 Admin-switched Extended capabilities (Waves, Streaming, Cross-docking, Monitors, Forecasting, Slotting with Loci, Simulation, Cartonization, Document templates, Integrations, Extension catalogue, 3PL billing).
 - **Deterministic flow and agent boundary:** Rule-based Floor Assessment and deterministic seven-stage warehouse flow model, which replays a warehouse day to compare staffing options; optional MCP surface (12 read tools, 6 prepare tools, 3 proposal tools under the user's own login, off by default) where agents propose and people approve every write.
-- **Documentation discipline:** 163 documents and 67 decision records at 2.1.1, each cited to code, known defects included.
+- **Documentation discipline:** 226 documents and 112 decision records (karyowms.com, read 2027-01-01), each cited to code, known defects included.
 - *Scope note:* Independent self-hosted research project, not a commercial customer deployment. Source repository is private; read access is granted by request via https://karyowms.com/access/.
 
 ### Hive Intelligence (v0.12.0 on PyPI, Apache-2.0, public source)

@@ -31,6 +31,12 @@ jobs:
       - name: Test persona verification rules
         run: node --test scripts/test-verify-persona.mjs
 
+      - name: Test link check rules
+        run: node --test scripts/test-check-links.mjs
+
+      - name: Check cited links
+        run: node scripts/check-links.mjs
+
       - name: Test pull script
         run: node --test scripts/test-pull-yash.mjs
 

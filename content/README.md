@@ -25,4 +25,4 @@ Examples:
 3. **Mandatory URL citation:** Every ledger file must include the exact live public `Source:` URL and publish date at the top.
 4. Recompute SHA-256 hashes and update `content/MANIFEST.json`.
 5. Tighten/merge any genuinely new public signal into `OPINIONS.md` and `VOICE.md` without bloating them.
-6. Run `node scripts/verify-persona.mjs` and open a pull request gated by the CI persona check (never push directly to `main`, and abort if any privacy, binary, image, URL allowlist, or manifest check fails).
+6. Run `node scripts/verify-persona.mjs` and `node scripts/check-links.mjs`, then open a pull request gated by the CI persona check (never push directly to `main`, and abort if any privacy, binary, image, URL allowlist, or manifest check fails).

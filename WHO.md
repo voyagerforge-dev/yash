@@ -32,7 +32,7 @@
 
 > "AI is not a silver bullet for every problem in logistics, but it is a useful tool, unique in what it offers, that can make traditional systems better."
 
-(Source: https://yash.voyagerforge.dev)
+(Source: https://yash.voyagerforge.dev, read 2026-12-06; the page no longer shows it)
 
 ## Interests and favourites
 

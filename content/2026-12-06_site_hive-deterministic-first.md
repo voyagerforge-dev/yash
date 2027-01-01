@@ -19,3 +19,7 @@ The Hive site presents Hive Intelligence 0.9.0 as something different from tradi
 - "It retrieves and ranks cards; it does not generate answers." (README)
 - "both omissions are deliberate" (README, on shipping no deployment and no corpus)
 - "Written for whoever is next in the code, human or otherwise." (README)
+
+## Later reading
+
+Read again 2027-01-01: the README no longer has a section on what the repository is not, or the first two lines quoted from it above.
