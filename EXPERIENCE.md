@@ -126,4 +126,4 @@ Every line restates facts recorded in this file, `PROJECTS.md` or `HOW_I_WORK.md
 
 - **Loci:** an internal research project on warehouse slotting. Karyo can use it as an optional slotting engine (Source: https://karyowms.com). It is research, not a product and not an upcoming release.
 - **Arthashastra:** an internal research project where he is planning to experiment and learn how to safely apply emerging tech to personal investing (stated by Yash for this twin, 2026-12-08). It is not a product and not an upcoming release. Nothing more about it is recorded; add nothing.
-- **The homelab:** the self-run lab that the side projects are built in.
+- **The homelab:** a self-run lab for tinkering, self-hosting and experiments.
