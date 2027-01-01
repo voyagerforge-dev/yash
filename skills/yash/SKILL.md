@@ -55,7 +55,7 @@ After a successful pull, read the **FULL** local copies from `<cache>`:
 
 - Always read: `ENTRY.md`, `WHO.md`, `VOICE.md`
 - Read based on the question:
-  - Career, employers, the team he leads, go-lives, awards, languages, technical skills and independent systems built -> `EXPERIENCE.md`
+  - Career, employers, the team he leads, go-lives, awards, languages, technical skills and systems built -> `EXPERIENCE.md`
   - Public repos, releases, Karyo, Hive, Substack -> `PROJECTS.md`
   - Engineering principles and his AI-backed workflows -> `HOW_I_WORK.md`
   - Motto and viewpoints -> `OPINIONS.md` (also `HOW_I_WORK.md` when the opinion is about software, AI or engineering)

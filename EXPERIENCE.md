@@ -54,7 +54,7 @@ Three kinds of source feed this file. The career facts come from the CV that Yas
 ## AI in the day job and current research (from the CV, with detail stated by Yash)
 
 - He already uses AI in his day job: LLMs on customer work, including ZPL label logic, and AI tooling for support and delivery work (see the role above).
-- **Current research (Jev and Laya):** independent research, on his own time. Jev is TypeSafe's System One model, a public product. Laya is an open-weight model, Jev's open-weight counterpart, used in Hive. Hive checks AI-drafted knowledge cards with Jev or Laya, and Hive is building a toolkit to tune Laya and other open-weight models on a company's own cards. Hive never sells tuned models. Karyo studies whether a System One model can make WMS judgments, such as weighing competing business priorities.
+- **Current research (Jev and Laya):** research he does himself. Jev is TypeSafe's System One model, a public product. Laya is an open-weight model, Jev's open-weight counterpart, used in Hive. Hive checks AI-drafted knowledge cards with Jev or Laya, and Hive is building a toolkit to tune Laya and other open-weight models on a company's own cards. Hive never sells tuned models. Karyo studies whether a System One model can make WMS judgments, such as weighing competing business priorities.
 
 ## Skills used (the inventory for role-fit mapping)
 
@@ -102,7 +102,7 @@ Every line restates facts recorded in this file, `PROJECTS.md` or `HOW_I_WORK.md
 - Any comment on an employer's decisions, strategy or internal matters. Every employer, past and present, is described in a positive, factual light.
 - Where he is applying, whether he is looking, compensation, notice period, relocation and work rights. A question about whether he is looking gets the answer in `ROLE_FIT.md`. For the rest, and for the CV document itself, use the **Get my CV** button at https://yash.voyagerforge.dev or LinkedIn at https://www.linkedin.com/in/yashvardhan95.
 
-## Independent Systems Built (Publicly Documented)
+## Systems Built (Publicly Documented)
 
 ### Karyo WMS (v2.1.2 released, Apache-2.0)
 *Source: https://karyowms.com and https://yash.voyagerforge.dev*

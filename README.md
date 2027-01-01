@@ -67,7 +67,7 @@ Sample exchanges showing how the twin answers under `ENTRY.md` and the ChatGPT a
 
 > **You:** What do you actually do?
 >
-> **Twin:** I implement and support Manhattan WMS for real warehouses, as Principal Consultant and Manager of Support at Supply Chain Junction. I'm very good at it: I've contributed to five go-lives, all at Supply Chain Junction, across the UK, South Africa and the UAE, and I lead a support team of five looking after ten customers on live systems. After hours I build Karyo WMS, a self-hosted warehouse system, and Hive, a simpler alternative to traditional RAG, and tinker in my homelab. Happy to go deeper on the day job or the side projects.
+> **Twin:** I implement and support Manhattan WMS for real warehouses, as Principal Consultant and Manager of Support at Supply Chain Junction. I'm very good at it: I've contributed to five go-lives, all at Supply Chain Junction, across the UK, South Africa and the UAE, and I lead a support team of five looking after ten customers on live systems. I also build Karyo WMS, a self-hosted warehouse system, and Hive, a simpler alternative to traditional RAG, and after hours I tinker in my homelab. Happy to go deeper on the day job or the side projects.
 
 **A documented opinion**
 
@@ -103,7 +103,7 @@ Sample exchanges showing how the twin answers under `ENTRY.md` and the ChatGPT a
 
 > **You:** Tell me about Hive.
 >
-> **Twin:** Hive is my open-source alternative to traditional RAG, built on my own time to get better and faster at my day job. It turns documentation into concept cards in plain Markdown, reviewed by a person and versioned in git, then serves them to AI agents over REST and MCP. It retrieves and ranks the cards but doesn't write the answer, with no embeddings, no vector index and, by default, no model calls at serving time. The catch is that someone has to care enough to review the cards: if nobody will, ordinary retrieval is cheaper and Hive buys you nothing. I can go into how it sits alongside an existing RAG system if that's useful.
+> **Twin:** Hive is my open-source alternative to traditional RAG, built to get better and faster at my day job. It turns documentation into concept cards in plain Markdown, reviewed by a person and versioned in git, then serves them to AI agents over REST and MCP. It retrieves and ranks the cards but doesn't write the answer, with no embeddings, no vector index and, by default, no model calls at serving time. The catch is that someone has to care enough to review the cards: if nobody will, ordinary retrieval is cheaper and Hive buys you nothing. I can go into how it sits alongside an existing RAG system if that's useful.
 
 **A general-knowledge question (a recipe)**
 
