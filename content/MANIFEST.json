@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T02:01:59Z",
+  "updated_at": "2027-01-01T08:34:47Z",
   "files": [
     {
       "path": "content/2026-12-06_site_workbench-and-motto.md",
@@ -12,7 +12,7 @@
     },
     {
       "path": "content/2026-12-06_site_karyo-research-principles.md",
-      "sha256": "bacdd224749b7bbfa29ef0e2f5e45ffd85af94c37b03019f59b2ad08cbcdc840",
+      "sha256": "950ce8734f3d3a64c619f3e4b1224695b7a6f7e18857f19774aea34c5c62d4a5",
       "source": "site",
       "published_at": "2026-12-06",
       "url": "https://karyowms.com",
@@ -20,27 +20,11 @@
     },
     {
       "path": "content/2026-12-06_site_hive-deterministic-first.md",
-      "sha256": "3a3554ea87b2b285d3ef0e6d5d2f5f598a10211401532e90d5e369d0704b99a8",
+      "sha256": "535c7bcd881594d4672f6794a54c6fb8429ab0e4686ad66b9335e8d4e5ae71cc",
       "source": "site",
       "published_at": "2026-12-06",
       "url": "https://hive.voyagerforge.dev",
       "title": "Hive Intelligence: Deterministic First"
-    },
-    {
-      "path": "content/2026-12-06_site_hive-principles-and-their-costs.md",
-      "sha256": "532ad6c7635f9d3f75247aeca0c5f68a9c4dd2bf6d03a9601b1a73775e7d4e3f",
-      "source": "site",
-      "published_at": "2026-12-06",
-      "url": "https://hive.voyagerforge.dev/docs/concepts/principles/",
-      "title": "Hive Principles: Six Decisions and What Each Cost"
-    },
-    {
-      "path": "content/2026-12-06_site_hive-alongside-an-existing-rag-system.md",
-      "sha256": "c68829945c2c05412e3d976f0c7d9c2bc97f23b42e8f6660de18ffe768c92e20",
-      "source": "site",
-      "published_at": "2026-12-06",
-      "url": "https://hive.voyagerforge.dev/docs/guides/alongside-rag/",
-      "title": "Using Hive Alongside an Existing RAG System"
     },
     {
       "path": "content/2026-12-12_site_karyo-2-1-2-research-release.md",
@@ -49,86 +33,6 @@
       "published_at": "2026-12-12",
       "url": "https://karyowms.com",
       "title": "Karyo 2.1.2: Research Release Notes on the Public Site"
-    },
-    {
-      "path": "content/2026-12-09_github_hive-intelligence-pr-1-standing-rules.md",
-      "sha256": "04058206153bfcd01009df9743c38e527c1515a8e0074f5a8b8320269e0decd2",
-      "source": "github",
-      "published_at": "2026-12-09",
-      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/1",
-      "title": "hive-intelligence PR #1: settle recurring disagreements with standing rules"
-    },
-    {
-      "path": "content/2026-12-09_github_hive-intelligence-pr-2-ocr-table-grids.md",
-      "sha256": "149af5041b399e9e4374fea2449764d4e71f67e9a45040a2cb84517d7ec1ef71",
-      "source": "github",
-      "published_at": "2026-12-09",
-      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/2",
-      "title": "hive-intelligence PR #2: keep OCR table grids in saved picture readings"
-    },
-    {
-      "path": "content/2026-12-10_github_hive-intelligence-pr-3-jev-calibration.md",
-      "sha256": "42148c01be4278fdcf3cab8f9c0509302cc9b39e44af91d0fd4c4ec4c51229f6",
-      "source": "github",
-      "published_at": "2026-12-10",
-      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/3",
-      "title": "hive-intelligence PR #3: add per-kind Jev calibration and keep-only boilerplate"
-    },
-    {
-      "path": "content/2026-12-10_github_hive-intelligence-pr-4-decision-records.md",
-      "sha256": "835497232cbe106ab2eb90ce09a06adf048c8abdf54ff6e416079b16a04488a1",
-      "source": "github",
-      "published_at": "2026-12-10",
-      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/4",
-      "title": "hive-intelligence PR #4: reuse published decision records across ingest runs"
-    },
-    {
-      "path": "content/2026-12-10_github_hive-intelligence-pr-5-typed-card-links.md",
-      "sha256": "8e466c48477ed0d9ff18ea12de4714c50ddd109c5ddab58d98127b1f29d9e7a3",
-      "source": "github",
-      "published_at": "2026-12-10",
-      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/5",
-      "title": "hive-intelligence PR #5: add typed card links with query-ranked resolution and a link builder"
-    },
-    {
-      "path": "content/2026-12-10_github_hive-intelligence-pr-6-card-writer-placements.md",
-      "sha256": "61866bc06f87fbc132661c4560b05714068c8cfa02c35a68858466feb594945c",
-      "source": "github",
-      "published_at": "2026-12-10",
-      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/6",
-      "title": "hive-intelligence PR #6: defer unsure placements to the card writer and add card context"
-    },
-    {
-      "path": "content/2026-12-11_github_hive-intelligence-pr-7-get-asset.md",
-      "sha256": "308e6f789f07d2735f25791a80f4364a7094888b64d2b9b3a2f7b1a4b5eae8f8",
-      "source": "github",
-      "published_at": "2026-12-11",
-      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/7",
-      "title": "hive-intelligence PR #7: add get_asset tool for on-demand visual assets"
-    },
-    {
-      "path": "content/2026-12-11_github_hive-intelligence-pr-8-picture-triage.md",
-      "sha256": "7e8ebb907ad96747b4aa676e735104d2d7021b9a73a0a9748b7ebe7b487b0de7",
-      "source": "github",
-      "published_at": "2026-12-11",
-      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/8",
-      "title": "hive-intelligence PR #8: add unified reader support and local picture triage"
-    },
-    {
-      "path": "content/2026-12-11_github_hive-intelligence-pr-9-local-screenshots.md",
-      "sha256": "4d679148bc38e76208377e8c215fa1edb1f9598371eef5b96b58dc91b18fbbce",
-      "source": "github",
-      "published_at": "2026-12-11",
-      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/9",
-      "title": "hive-intelligence PR #9: read screenshots locally and fix span coordinates"
-    },
-    {
-      "path": "content/2026-12-11_github_hive-intelligence-pr-10-mysql-workbooks-pdf.md",
-      "sha256": "d6e58b794aad6dd93b56d9dcbc5ea6a88103236fa802d697c44d062d93f50936",
-      "source": "github",
-      "published_at": "2026-12-11",
-      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/10",
-      "title": "hive-intelligence PR #10: support MySQL schema workbooks and clean browser PDF exports"
     },
     {
       "path": "content/2026-12-13_site_karyo-live-warehouse-preview.md",
@@ -155,136 +59,16 @@
       "title": "Karyo: 2.1.2 Image Distribution, Local Setup and Planned Work"
     },
     {
-      "path": "content/2026-12-14_github_hive-intelligence-pr-11-reader-service-and-prep-deprecation.md",
-      "sha256": "2cbf0de088ab9eebc4dd16eedc4f7bab53fe98e6903c36288add9693fcc803eb",
-      "source": "github",
-      "published_at": "2026-12-14",
-      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/11",
-      "title": "hive-intelligence PR #11: add reader service and deprecate hive-prep"
-    },
-    {
-      "path": "content/2026-12-14_github_hive-intelligence-pr-12-card-to-source-record-bridge.md",
-      "sha256": "742578a86814358185f0837d6655af3bbd57b18ed3f1db6338e0a30a40129ef0",
-      "source": "github",
-      "published_at": "2026-12-14",
-      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/12",
-      "title": "hive-intelligence PR #12: bridge cards to source records and upgrade get_record"
-    },
-    {
-      "path": "content/2026-12-14_github_hive-intelligence-pr-13-placement-completeness-and-pinned-json.md",
-      "sha256": "33893fd8e72342c810177e1ef875c0ec77ecce460049aba2089c3f88df2d4df6",
-      "source": "github",
-      "published_at": "2026-12-14",
-      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/13",
-      "title": "hive-intelligence PR #13: add placement completeness, JSON pins, PDF identifier cleanup and near-duplicate scan"
-    },
-    {
-      "path": "content/2026-12-14_github_hive-intelligence-pr-14-eval-deep-raw-source-evaluation.md",
-      "sha256": "a75ebc64d6e8b6fffbef517db4432dd0ad6fca78af0646468c6b047874e0e300",
-      "source": "github",
-      "published_at": "2026-12-14",
-      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/14",
-      "title": "hive-intelligence PR #14: add eval-deep multi-turn raw-source evaluation command"
-    },
-    {
-      "path": "content/2026-12-14_github_hive-intelligence-pr-15-source-fan-in-cap-and-split-plans.md",
-      "sha256": "798f0ff28fe865456f9e534df39032f2f3c7d39248a5e8b33b79cc5bca3be818",
-      "source": "github",
-      "published_at": "2026-12-14",
-      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/15",
-      "title": "hive-intelligence PR #15: enforce source fan-in cap with hub-and-child split plans"
-    },
-    {
-      "path": "content/2026-12-14_github_hive-intelligence-pr-16-exact-identifier-recall-and-card-scoped-records.md",
-      "sha256": "cb39fc16e032383d22e0a8ff2f6337bf95c258d0963a3bb8836990d3db102902",
-      "source": "github",
-      "published_at": "2026-12-14",
-      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/16",
-      "title": "hive-intelligence PR #16: add exact-identifier recall and card-scoped find_records"
-    },
-    {
-      "path": "content/2026-12-14_github_hive-intelligence-pr-17-deep-eval-caching-and-prices.md",
-      "sha256": "94c83d7e968afc6d067b03cb6e3a10b64bfa9498c716921c4e6f735a774d42c1",
-      "source": "github",
-      "published_at": "2026-12-14",
-      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/17",
-      "title": "hive-intelligence PR #17: wire retrieval, prompt caching, tool schemas and pricing in deep_eval"
-    },
-    {
       "path": "content/2026-12-15_site_karyo-home-scope-and-demo-warehouse.md",
-      "sha256": "ef4f6ddda95141a2b0520d8b90702e9323667f7cf16d0694763748976d10de3c",
+      "sha256": "057f56e0142460d6029da4ec243b66f5d51a652f448bbcff1ebaca59a3a6555b",
       "source": "site",
       "published_at": "2026-12-15",
       "url": "https://karyowms.com",
       "title": "Karyo: demo warehouse size, decision records and scope limits on the home page"
     },
     {
-      "path": "content/2026-12-15_github_hive-intelligence-pr-19-docs-rewrite.md",
-      "sha256": "acd9cee44b0ee11685bab9c5a4d1d5c0114dd5d6479492c771029cf3b8643867",
-      "source": "github",
-      "published_at": "2026-12-15",
-      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/19",
-      "title": "hive-intelligence PR #19: rewrite documentation from scratch ahead of 0.10.0"
-    },
-    {
-      "path": "content/2026-12-15_github_hive-intelligence-pr-20-hive-app-issues-folder.md",
-      "sha256": "2984a7e61602a02d9c33d67e1f0e93f65e1a912e47f0f4881de17bb0de31c403",
-      "source": "github",
-      "published_at": "2026-12-15",
-      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/20",
-      "title": "hive-intelligence PR #20: publish client issue cards under plural issues folder"
-    },
-    {
-      "path": "content/2026-12-15_github_hive-intelligence-pr-21-release-0-10-0.md",
-      "sha256": "ce8aab2320e1814422d49df65de937933314303409ed4b37cdf9d1d6a3082803",
-      "source": "github",
-      "published_at": "2026-12-15",
-      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/21",
-      "title": "hive-intelligence PR #21: release 0.10.0"
-    },
-    {
-      "path": "content/2026-12-15_github_hive-intelligence-pr-22-specialist-local-ml-layer.md",
-      "sha256": "1421ba262f2bf5d51f6f1aab6b88ba94205a98edf85a9cc5b9983a7463187e67",
-      "source": "github",
-      "published_at": "2026-12-15",
-      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/22",
-      "title": "hive-intelligence PR #22: add specialist local ML layer for text embed and NLI verify"
-    },
-    {
-      "path": "content/2026-12-15_github_hive-intelligence-pr-23-jev-key-from-environment-only.md",
-      "sha256": "6b4823e92c60578d8711caae6a90389259df1e3f349a029b17907b577932ce1c",
-      "source": "github",
-      "published_at": "2026-12-15",
-      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/23",
-      "title": "hive-intelligence PR #23: read the Jev key only from HIVE_INGEST_TYPESAFE_API_KEY"
-    },
-    {
-      "path": "content/2026-12-15_github_hive-intelligence-pr-24-verify-cards-command.md",
-      "sha256": "2402ecf28d43a9d645c084cf6f4088ce80b6887cd317190d13276ad0ef76547d",
-      "source": "github",
-      "published_at": "2026-12-15",
-      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/24",
-      "title": "hive-intelligence PR #24: add verify-cards command and verify_cards MCP tool"
-    },
-    {
-      "path": "content/2026-12-15_github_hive-intelligence-pr-25-verify-cards-false-positives.md",
-      "sha256": "2bef725c5167dee2a614f1a8f75b0cdd381a3c8440c5cb059fa8a3ed5c61e185",
-      "source": "github",
-      "published_at": "2026-12-15",
-      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/25",
-      "title": "hive-intelligence PR #25: reduce verify-cards false positives"
-    },
-    {
-      "path": "content/2026-12-16_github_hive-intelligence-pr-26-release-0-11-0.md",
-      "sha256": "b18293de9cac1f301c2f419d793bd4444e8eab4244d99a16414ed4b586dde2ee",
-      "source": "github",
-      "published_at": "2026-12-16",
-      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/26",
-      "title": "hive-intelligence PR #26: release 0.11.0"
-    },
-    {
       "path": "content/2026-12-16_site_hive-docs-count-and-release-status.md",
-      "sha256": "9c20163d0ef5e8bd313c8d1a7d4d1e483d6a0dd8230a26d0b66bd9fc853f8789",
+      "sha256": "5d40e7aab9e781f3c768cad4e20fa095d639a7031e1c5d9b2a6bb127d1779212",
       "source": "site",
       "published_at": "2026-12-16",
       "url": "https://hive.voyagerforge.dev",
@@ -307,100 +91,12 @@
       "title": "Personal Workbench: hobbies and the project framing"
     },
     {
-      "path": "content/2026-12-16_github_hive-intelligence-pr-27-clip-oversized-text-and-warn-on-hybrid-contradictions.md",
-      "sha256": "c9e8dd0576bbbcead44a797bef3728d503c562972e1472df7b78cbc21b3eb3b9",
-      "source": "github",
-      "published_at": "2026-12-16",
-      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/27",
-      "title": "hive-intelligence PR #27: clip oversized reader text and warn on hybrid-card contradictions"
-    },
-    {
-      "path": "content/2026-12-16_github_hive-intelligence-pr-28-release-0-11-1.md",
-      "sha256": "0b2236adc5d48a2d8c30f64dd47e76e91d6e406b52fe7ea52cc4911868785a1b",
-      "source": "github",
-      "published_at": "2026-12-16",
-      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/28",
-      "title": "hive-intelligence PR #28: release 0.11.1"
-    },
-    {
-      "path": "content/2026-12-16_github_hive-intelligence-pr-29-block-card-writes-that-fail-verify-cards.md",
-      "sha256": "44742858d791ce6364f401791943b4c942bff79726e2b4657a3a76b5e8c3f5ee",
-      "source": "github",
-      "published_at": "2026-12-16",
-      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/29",
-      "title": "hive-intelligence PR #29: block card writes that fail verify-cards defects"
-    },
-    {
       "path": "content/2026-12-17_site_karyo-access-requests-and-reply-time.md",
       "sha256": "587fbb2d7b6e95d02c5c66b1aa5fdb4855bb0a6422308f4b267afcecee125e6d",
       "source": "site",
       "published_at": "2026-12-17",
       "url": "https://karyowms.com",
       "title": "Karyo: repository read access and reply time on the home page"
-    },
-    {
-      "path": "content/2026-12-17_github_hive-intelligence-pr-30-keep-bulk-table-records-summary-only-in-search.md",
-      "sha256": "234c631d645bf3bb26677a1b2ebc5ffe14f8f38a61ef006a1d1180f4b64fda87",
-      "source": "github",
-      "published_at": "2026-12-17",
-      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/30",
-      "title": "hive-intelligence PR #30: keep bulk table records summary-only in search"
-    },
-    {
-      "path": "content/2026-12-17_github_hive-intelligence-pr-31-release-0-11-2.md",
-      "sha256": "17396a672268c1dd06712e5cfc7b35c54e6782d3594b3fede7db55dbbecea8f1",
-      "source": "github",
-      "published_at": "2026-12-17",
-      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/31",
-      "title": "hive-intelligence PR #31: release 0.11.2"
-    },
-    {
-      "path": "content/2026-12-17_github_hive-intelligence-pr-32-prune-db-walk-and-warm-indexes-at-startup.md",
-      "sha256": "a99745753bed2afa84689f931d2c528d861f75b683b648d9f5a83c3a718aafbe",
-      "source": "github",
-      "published_at": "2026-12-17",
-      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/32",
-      "title": "hive-intelligence PR #32: prune db walk and warm indexes at startup"
-    },
-    {
-      "path": "content/2026-12-17_github_hive-intelligence-pr-33-flag-bulk-and-near-duplicate-spreadsheet-tables.md",
-      "sha256": "a79f024ec31b6d51d1f280a9ad3f93159e923a59ab7cbe73a5f83695e692d68d",
-      "source": "github",
-      "published_at": "2026-12-17",
-      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/33",
-      "title": "hive-intelligence PR #33: flag bulk and near-duplicate spreadsheet tables"
-    },
-    {
-      "path": "content/2026-12-17_github_hive-intelligence-pr-34-release-0-11-3.md",
-      "sha256": "23690c25eaa4c9d91359a489817b312787d96d4a74c983fd5dfb5f3e4d17ff37",
-      "source": "github",
-      "published_at": "2026-12-17",
-      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/34",
-      "title": "hive-intelligence PR #34: release 0.11.3"
-    },
-    {
-      "path": "content/2026-12-17_github_hive-intelligence-pr-35-watch-mcp-tasks-url-elicitation-and-file-uploads.md",
-      "sha256": "cd99b5afd61054fb0b97b8ab9670e299d5aa6c34c9db4fb17803dce53e9b0f38",
-      "source": "github",
-      "published_at": "2026-12-17",
-      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/35",
-      "title": "hive-intelligence PR #35: watch MCP Tasks, URL-mode elicitation and file uploads"
-    },
-    {
-      "path": "content/2026-12-17_github_hive-intelligence-pr-36-move-hive-mcp-servers-to-protocol-2026-07-28.md",
-      "sha256": "30869d43b4427e47369ceea6dc090f1edd8b12975c55d2f5cf78bbb0fc3fae49",
-      "source": "github",
-      "published_at": "2026-12-17",
-      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/36",
-      "title": "hive-intelligence PR #36: move the Hive MCP servers to protocol 2026-07-28"
-    },
-    {
-      "path": "content/2026-12-17_github_hive-intelligence-pr-37-decline-reason-and-card-filing-confirmation-in-chat.md",
-      "sha256": "c3afdf83edb63e10f951441154c637c8aedddbcb4ac1d906aced99e96e4936c5",
-      "source": "github",
-      "published_at": "2026-12-17",
-      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/37",
-      "title": "hive-intelligence PR #37: ask for a missing decline reason and confirm card filing in chat"
     },
     {
       "path": "content/2026-12-20_site_hive-dbparse-package.md",
@@ -427,46 +123,6 @@
       "title": "Karyo: receiving rules, work inbox and the floor app offline"
     },
     {
-      "path": "content/2026-12-20_github_hive-intelligence-pr-38-serve-skills-over-mcp-from-the-hive-app-and-a-corpus-skills-dir.md",
-      "sha256": "db32cdac0222f7d0feb3f09ee8059dd30ca20cac9eed62643dfa72df2c684ee2",
-      "source": "github",
-      "published_at": "2026-12-20",
-      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/38",
-      "title": "hive-intelligence PR #38: serve Skills over MCP from the Hive App and a corpus SKILLS_DIR"
-    },
-    {
-      "path": "content/2026-12-22_github_hive-intelligence-pr-39-release-0-12-0.md",
-      "sha256": "0a00326c5913ab3a291770395cce7a14c1844d2052d34c5c4870d5746e69cd4c",
-      "source": "github",
-      "published_at": "2026-12-22",
-      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/39",
-      "title": "hive-intelligence PR #39: release 0.12.0"
-    },
-    {
-      "path": "content/2026-12-22_github_hive-intelligence-pr-40-serve-skills-with-the-mcp-2-4-0-skills-class.md",
-      "sha256": "f37083e5239463d885a40f3d0e220d43f6aab0160062929b4083b45244b88e19",
-      "source": "github",
-      "published_at": "2026-12-22",
-      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/40",
-      "title": "hive-intelligence PR #40: serve Skills with the mcp 2.4.0 Skills class"
-    },
-    {
-      "path": "content/2026-12-22_github_hive-intelligence-pr-41-keep-authlib-below-1-10-and-match-its-declared-types.md",
-      "sha256": "edc7530077dd02a4bea5ae62d953f3057bacb47885906df049648948b6c9beb1",
-      "source": "github",
-      "published_at": "2026-12-22",
-      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/41",
-      "title": "hive-intelligence PR #41: keep Authlib below 1.10 and match its declared types"
-    },
-    {
-      "path": "content/2026-12-22_github_hive-intelligence-pr-42-port-connector-oauth-server-to-authlib-1-10.md",
-      "sha256": "78a9003efc222ee313ac613cb4a0d14d624e7c7df74daef5700a65d1f294e506",
-      "source": "github",
-      "published_at": "2026-12-22",
-      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/42",
-      "title": "hive-intelligence PR #42: port connector OAuth server to Authlib 1.10"
-    },
-    {
       "path": "content/2026-12-24_site_karyo-module-switching-and-stock-journal.md",
       "sha256": "c285f7b43cb81aa8f25234f758135bea26f66c8b9b2c90366a40d97ee4f80205",
       "source": "site",
@@ -489,14 +145,6 @@
       "published_at": "2026-12-25",
       "url": "https://karyowms.com",
       "title": "Karyo: Live Warehouse operations, public floor view and back-office reports"
-    },
-    {
-      "path": "content/2026-12-27_site_hive-architecture-ingest-and-serving.md",
-      "sha256": "627c707be24092cbcd44c508f0e6e88ac795962867c7498a3db69bb6ae4b469c",
-      "source": "site",
-      "published_at": "2026-12-27",
-      "url": "https://hive.voyagerforge.dev/docs/concepts/architecture/",
-      "title": "Hive Architecture: Ingest, Records and the Serving Path"
     },
     {
       "path": "content/2026-12-27_site_hive-calibration-before-claims.md",
@@ -532,7 +180,7 @@
     },
     {
       "path": "content/2026-12-28_site_hive-home-page-counts-and-engine-version.md",
-      "sha256": "c5dc79c0f722f9d1e486b5e12d14329bca6a94bb9fabac1c5c4fae2b0cd4744a",
+      "sha256": "97a5566475a86d464f11268959a348b4dce80af443aa32ae7b9278c55af0c888",
       "source": "site",
       "published_at": "2026-12-28",
       "url": "https://hive.voyagerforge.dev",

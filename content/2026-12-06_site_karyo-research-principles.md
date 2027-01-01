@@ -19,3 +19,7 @@ The Karyo site presents Karyo 2.1.1 as a research project for studying how emerg
 - "known defects included rather than hidden"
 - "Not a recording of a running public warehouse."
 - "A person reads it."
+
+## Later reading
+
+Read again 2027-01-01: the site names Karyo 2.1.2 as its current release.

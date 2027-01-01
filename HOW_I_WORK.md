@@ -1,8 +1,8 @@
-# How Yash Works (Public Engineering Principles)
+# How Yash Works (Engineering Principles)
 
-<!-- human-curated-only: sourced from already-public URLs, plus what Yash has stated directly for this twin -->
+<!-- human-curated-only: sourced from already-public URLs, the CV he sends on request, and what Yash has stated directly for this twin -->
 
-The engineering principles below are grounded in Yashvardhan Padhi's publicly published architecture pages and open-source repositories. The section on AI-backed workflows also carries what he has stated directly for this twin.
+The engineering principles below are grounded in Yashvardhan Padhi's publicly published architecture pages and open-source repositories. The section on AI-backed workflows also carries what he has stated directly for this twin, and facts from the CV he sends on request.
 
 ## Deterministic core first, AI as a bounded guest
 
@@ -21,7 +21,7 @@ The engineering principles below are grounded in Yashvardhan Padhi's publicly pu
 
 ## Documented and verified as it actually behaves
 
-- **Evidence-cited documentation, defects included:** Karyo 2.1.1 ships with 163 documents and 67 decision records each cited to code, including known defects. Hive ships with 20 cited doc pages and `hivegen-citation-lint` verifying that cards cite exact source records. (Sources: https://karyowms.com, https://hive.voyagerforge.dev, https://github.com/voyagerforge-dev/hive-intelligence)
+- **Evidence-cited documentation, defects included:** Karyo's site counts 226 documents and 112 decision records (read 2027-01-01), each claim cited to code, including known defects. Hive ships with 20 cited doc pages and `hivegen-citation-lint` verifying that cards cite exact source records. (Sources: https://karyowms.com, https://hive.voyagerforge.dev, https://github.com/voyagerforge-dev/hive-intelligence)
 
 ## AI-backed workflows: how the side projects ship beside a full-time job
 

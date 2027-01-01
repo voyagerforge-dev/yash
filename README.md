@@ -190,7 +190,7 @@ daily Infinitary automation (daily refresh)    /yash question
                  short first-person answer (links on request)
 ```
 
-### Public-only sourcing contract (the daily refresh)
+### Sourcing contract: the daily refresh reads public pages only
 
 - **Allowed public sources ONLY for the automation (the verifier rejects any other URL in persona files):**
   - Live site: https://yash.voyagerforge.dev (and subpaths)
@@ -206,6 +206,7 @@ daily Infinitary automation (daily refresh)    /yash question
 - **Strictly excluded (never distilled or stored):** No CV file, no client or customer names, no client figures, no results or tool descriptions from the current role, no cover letters, no application records, no target companies or target roles, no private repositories, no unpublished drafts, and no image files.
 - **Human-curated only (the daily refresh never modifies):** `README.md`, `ENTRY.md`, `WHO.md`, `EXPERIENCE.md`, `HOW_I_WORK.md`, `ROLE_FIT.md`, `skills/*`, `scripts/*`, `integrations/*`, `LICENSE`, `LICENSES/*`, `.github/*`. The `Human-curated path guard` check (`.github/workflows/path-guard.yml`, run with `pull_request_target` so it always uses the base-branch definition) fails any pull request that touches `scripts/`, `skills/`, `integrations/`, `.github/`, `LICENSES/`, `LICENSE`, `ENTRY.md`, `WHO.md`, `EXPERIENCE.md`, `HOW_I_WORK.md`, `ROLE_FIT.md`, or the root `README.md` unless it carries the `human-reviewed` label. Configure `Human-curated path guard` as a required status check in branch protection, because nothing in the repository can enforce that.
 - **Mandatory safety gate:** Daily refresh runs open pull requests gated in CI by `node scripts/verify-persona.mjs` (checks the repository structure, PII/email/phone patterns, CV/document binaries, image files, em dashes, the URL allowlist, the client guard, the job-result guard, the twin note, the plain AI-twin answer and CV routing in every instruction file, ChatGPT's 8,000-character limit on the pasted instructions block in `integrations/chatgpt-gpt-instructions.md`, and `content/MANIFEST.json` SHA-256 hashes).
+- **Dead link gate:** the same CI check then runs `node scripts/check-links.mjs`, which reads every cited link signed out and fails on one that is missing, including a site that answers a missing page with its home page. A site that refuses automated readers (LinkedIn does) is listed as not checked.
 - **Client guard:** the verifier fails on a client name or a client figure (a money amount, a revenue or contract figure, a store count or a volume) in any persona file. The list of client names is private and is never committed: CI reads it from the `PERSONA_CLIENT_DENYLIST` repository secret, and a local run reads the same variable or a gitignored `.client-denylist.local` file. In both, put one name per line; a line that starts with `#` is a comment. A match is reported by entry number and line, never by name. In CI the check fails when the secret is missing, so a pull request from a fork cannot pass it; without the list a local run still checks figures and prints a warning.
 
 ## Public links
