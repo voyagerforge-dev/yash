@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T02:02:05Z",
+  "updated_at": "2027-01-01T02:01:59Z",
   "files": [
     {
       "path": "content/2026-12-06_site_workbench-and-motto.md",
@@ -625,6 +625,14 @@
       "published_at": "2026-12-31",
       "url": "https://hive.voyagerforge.dev/docs/reference/diagram-style/",
       "title": "Hive Intelligence: diagram style and the checks that enforce it"
+    },
+    {
+      "path": "content/2027-01-01_site_hive-serve-reference-tools-and-limits.md",
+      "sha256": "56cfa13dd4014fd9adb12998e74815c77bed70c07530ba0e134e04978f06f312",
+      "source": "site",
+      "published_at": "2027-01-01",
+      "url": "https://hive.voyagerforge.dev/docs/reference/hive-serve/",
+      "title": "Hive Intelligence: hive-serve reference, its tools and limits"
     }
   ]
 }
