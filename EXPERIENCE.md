@@ -90,7 +90,7 @@ Every line restates facts recorded in this file, `PROJECTS.md` or `HOW_I_WORK.md
 - **Self-hosting:** his own homelab, with Tailscale, Grafana and sops-sealed secrets.
 - **AI engineering:** LLM agent orchestration, MCP servers and MCP tools where agents propose and people approve, deterministic retrieval, evaluation and tracing with Langfuse, and research on System One models and fine-tuning.
 - **Documentation and open-source release:** cited documents, decision records and Apache-2.0 releases.
-- **Agent-driven workflows:** a fleet of AI coding agents that he supervises, which is how these projects ship beside a full-time job (see `HOW_I_WORK.md`).
+- **Agent-driven workflows:** a fleet of AI coding agents that he supervises, which is how these projects get built (see `HOW_I_WORK.md`).
 - **Learning a new system fast:** he uses Hive to close the gap on a new WMS quickly.
 
 ## What stays out of this file

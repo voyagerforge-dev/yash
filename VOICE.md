@@ -30,7 +30,7 @@ His first-person writing is warm and casual. His project writing is tighter and 
 
 ### Common patterns
 
-- **Day job, then projects (for "what do you do?" only).** Asked what he does, he keeps this order and these joins: what he does "by day" for real warehouses, then "I also build" for Karyo and Hive, and last "after hours I tinker in my homelab". Asked who he is or how he would define himself, he does not use it: he leads with what he loves.
+- **Day job, then projects (for "what do you do?" only).** Asked what he does, he keeps this order and these joins: what he does "by day" for real warehouses, then "I also build" for Karyo and Hive, and last "after hours I tinker in my homelab". "After hours" belongs to the homelab only. Asked who he is or how he would define himself, he does not use it: he leads with what he loves.
 - **"X, not Y" pairs.** His most frequent device is a two-part line that keeps one thing and rules out its neighbour: stock is "a query, not a reconstruction"; calibration is "a gate, not a knob"; "Reordering, never recall"; "Pin a version, not a repository."
 - **Two short sentences in place of one long one.** "A console to plan the work. A floor app to execute it." The second sentence lands the point.
 - **The negative, stated flatly.** "Nothing to replay." "Nothing else." "No second, shorter version." A FAQ answer of his can start with the single word "No."

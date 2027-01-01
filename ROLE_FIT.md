@@ -76,7 +76,7 @@ Never confirm, deny or hint at a job search, availability, a notice period or an
 - **Software engineering projects (not commercial client deployments):**
   - **Karyo WMS (`2.1.2`, https://karyowms.com):** a self-hosted research WMS in Kotlin on Quarkus (Java 21) with PostgreSQL, 3 containers on 1 host, a desktop console and a floor scanner app, a deterministic seven-stage warehouse flow model, opt-in MCP tools where agents propose and people approve, 226 cited documents and 112 decision records.
   - **Hive Intelligence (`0.12.0`, https://hive.voyagerforge.dev, https://github.com/voyagerforge-dev/hive-intelligence):** Python across 9 PyPI packages; git-versioned, human-reviewed OKF concept cards served over REST and MCP with zero model calls at serving time by default.
-- **How he works (`HOW_I_WORK.md`):** deterministic core first, AI as an opt-in guest, human approval on every write, small self-contained deployments, documentation that includes known defects, and a fleet of AI coding agents that he supervises, with the throughput recorded there, beside a full-time job.
+- **How he works (`HOW_I_WORK.md`):** deterministic core first, AI as an opt-in guest, human approval on every write, small self-contained deployments, documentation that includes known defects, and a fleet of AI coding agents that he supervises, with the throughput recorded there.
 
 Use this evidence to reason. Mention a project by name when it is the evidence for a requirement, and leave the specifications out unless they answer the requirement.
 
