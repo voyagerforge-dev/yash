@@ -200,6 +200,8 @@ const jobResults = [
   ["content/2026-12-06_site_workbench-and-motto.md", "Rework fell to below 4 per cent."],
   ["EXPERIENCE.md", "With Hive, the support team closed 35% more tickets."],
   ["ROLE_FIT.md", "The nightly load is 5-fold quicker. (Source: https://karyowms.com)"],
+  ["PROJECTS.md", "With Hive, wave release finished 60% sooner."],
+  ["OPINIONS.md", "Karyo made the QC step 30% quicker."],
 ];
 
 for (const [rel, text] of jobResults) {

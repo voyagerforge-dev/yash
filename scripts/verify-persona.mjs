@@ -202,7 +202,7 @@ const clientFigurePatterns = [
 //     project link cannot vouch for a figure
 const resultFigurePattern = /\d\s?(?:%|percent\b|per\s+cent\b)|\d\s?(?:[x×]|times)\s+(?:faster|quicker|slower|fewer|less|more)\b|\d-fold\b/i;
 const sideProjectPattern = /\b(?:Karyo|Hive|Loci|Laya|Jev|Arthashastra|homelab)\b/i;
-const jobPattern = /\b(?:Supply\s+Chain\s+Junction|SCJ|employer|day\s+job|go-lives?|Manhattan|tickets?|severity|support\s+team|direct\s+reports|customers?)\b/i;
+const jobPattern = /\b(?:Supply\s+Chain\s+Junction|SCJ|employer|day\s+job|go-lives?|Manhattan|tickets?|severity|waves?|deselection|QC|support\s+team|direct\s+reports|customers?)\b/i;
 
 function checkResultFigures(text, rel) {
   text.split("\n").forEach((line, index) => {
