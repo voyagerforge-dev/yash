@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T08:34:47Z",
+  "updated_at": "2027-01-02T02:05:09Z",
   "files": [
     {
       "path": "content/2026-12-06_site_workbench-and-motto.md",
@@ -281,6 +281,182 @@
       "published_at": "2027-01-01",
       "url": "https://hive.voyagerforge.dev/docs/reference/hive-serve/",
       "title": "Hive Intelligence: hive-serve reference, its tools and limits"
+    },
+    {
+      "path": "content/2027-01-01_github_hive-intelligence-pr-1-ship-hive-as-one-vf-hive-package.md",
+      "sha256": "9f93d71c7fd5a7731a1b5979227d0eb3644828b88f69dc1d5b0b0028de372973",
+      "source": "github",
+      "published_at": "2027-01-01",
+      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/1",
+      "title": "hive-intelligence PR #1: ship Hive as one vf-hive package with one hive command"
+    },
+    {
+      "path": "content/2027-01-01_github_hive-intelligence-pr-10-stamp-hive-0-14-0.md",
+      "sha256": "450d85984f795258953e840f9b7f2cae8176baeddde1d52b7d3f89686706c0d4",
+      "source": "github",
+      "published_at": "2027-01-01",
+      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/10",
+      "title": "hive-intelligence PR #10: stamp Hive 0.14.0"
+    },
+    {
+      "path": "content/2027-01-01_github_hive-intelligence-pr-11-search-cards-and-records-from-hive-app.md",
+      "sha256": "3a1c3db81267ccb4ae3b0bdec3ff7179464214f77c18f38b3211f493b63cd7ea",
+      "source": "github",
+      "published_at": "2027-01-01",
+      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/11",
+      "title": "hive-intelligence PR #11: search the Hive's cards and records from Hive App"
+    },
+    {
+      "path": "content/2027-01-01_github_hive-intelligence-pr-12-stop-naming-where-one-operator-keeps-the-jev-key.md",
+      "sha256": "cb2038e810e77260526aae345d3385191d0ddd6d7b0ccaa318b8424f2d4a5ae2",
+      "source": "github",
+      "published_at": "2027-01-01",
+      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/12",
+      "title": "hive-intelligence PR #12: stop naming where one operator keeps the Jev key"
+    },
+    {
+      "path": "content/2027-01-01_github_hive-intelligence-pr-13-build-exact-api-request-text-through-connector-tools.md",
+      "sha256": "5f1c96812138149cf818913d9281beb9349da619869905a7f19674880f82ce9b",
+      "source": "github",
+      "published_at": "2027-01-01",
+      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/13",
+      "title": "hive-intelligence PR #13: build exact API request text through Hive App connector tools"
+    },
+    {
+      "path": "content/2027-01-01_github_hive-intelligence-pr-14-keep-card-history-and-change-many-cards-in-one-review.md",
+      "sha256": "f2c9a089eb298724a2a1042cb48bb3b8125adc5a1dbb0a403b7f687b81702e6e",
+      "source": "github",
+      "published_at": "2027-01-01",
+      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/14",
+      "title": "hive-intelligence PR #14: keep card history and change many cards in one review"
+    },
+    {
+      "path": "content/2027-01-01_github_hive-intelligence-pr-15-add-requests-page-that-builds-api-request-text.md",
+      "sha256": "72e77f2b79bc32ec21183b84b3960a76cab79789bf39122f0969d94b3044d280",
+      "source": "github",
+      "published_at": "2027-01-01",
+      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/15",
+      "title": "hive-intelligence PR #15: add a Requests page that builds API request text"
+    },
+    {
+      "path": "content/2027-01-01_github_hive-intelligence-pr-16-stop-serving-replaced-and-retired-shared-cards-as-current.md",
+      "sha256": "7aa5131695c3e646d0bf23305254bf53c251c5ade9eecac2999fde913bc9f8eb",
+      "source": "github",
+      "published_at": "2027-01-01",
+      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/16",
+      "title": "hive-intelligence PR #16: stop serving replaced and retired shared cards as current"
+    },
+    {
+      "path": "content/2027-01-01_github_hive-intelligence-pr-17-keep-replaced-and-retired-shared-cards-in-export.md",
+      "sha256": "1b17cea0ab6e09fc3f9eda669be39623e7e2b92bd88f92e422a23a339e3d0cbc",
+      "source": "github",
+      "published_at": "2027-01-01",
+      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/17",
+      "title": "hive-intelligence PR #17: keep replaced and retired shared cards in the export"
+    },
+    {
+      "path": "content/2027-01-01_github_hive-intelligence-pr-2-stamp-hive-0-13-0-for-first-vf-hive-release.md",
+      "sha256": "05e619374389c464f852c8520ee7adcf11507cbc9c58f662032f352f41689fd7",
+      "source": "github",
+      "published_at": "2027-01-01",
+      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/2",
+      "title": "hive-intelligence PR #2: stamp Hive 0.13.0 for the first vf-hive release"
+    },
+    {
+      "path": "content/2027-01-01_github_hive-intelligence-pr-3-export-a-corpus-as-linked-notes.md",
+      "sha256": "d584fa3e89f01e4e0d04922dd5e5ee8b54450be3fe6c1f184201e0b837f01145",
+      "source": "github",
+      "published_at": "2027-01-01",
+      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/3",
+      "title": "hive-intelligence PR #3: export a corpus as linked notes with hive cards export-notes"
+    },
+    {
+      "path": "content/2027-01-01_github_hive-intelligence-pr-4-verify-cards-reads-markdown-structure.md",
+      "sha256": "913d664b2d624acab5555b6c394ef50785ab77415287c27ee9ae0e087fe42057",
+      "source": "github",
+      "published_at": "2027-01-01",
+      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/4",
+      "title": "hive-intelligence PR #4: read cards by their Markdown structure in verify-cards"
+    },
+    {
+      "path": "content/2027-01-01_github_hive-intelligence-pr-5-bring-corpus-tools-and-skills-into-hive.md",
+      "sha256": "f29f9c1804c16b247f9249c8495ae2ff99f1bbc3fb4bb66871fb60d86f67dd8a",
+      "source": "github",
+      "published_at": "2027-01-01",
+      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/5",
+      "title": "hive-intelligence PR #5: bring the corpus tools and skills into Hive"
+    },
+    {
+      "path": "content/2027-01-01_github_hive-intelligence-pr-6-drop-old-name-distributions-from-release-set.md",
+      "sha256": "d41aef22cc3cc9dbcad0bd0d80a51de3a91f29ffdda21001186eabc41eb7d783",
+      "source": "github",
+      "published_at": "2027-01-01",
+      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/6",
+      "title": "hive-intelligence PR #6: drop the old-name distributions from the release set"
+    },
+    {
+      "path": "content/2027-01-01_github_hive-intelligence-pr-7-add-search-index-that-hive-serve-reads.md",
+      "sha256": "5112d1b471d7e1fad13c224e5474bcd5740ae8b30a473dfefe393980af065816",
+      "source": "github",
+      "published_at": "2027-01-01",
+      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/7",
+      "title": "hive-intelligence PR #7: add a search index that hive serve reads"
+    },
+    {
+      "path": "content/2027-01-01_github_hive-intelligence-pr-8-refuse-a-clients-dir-that-is-not-a-directory.md",
+      "sha256": "8bb9be95f4bd849a49e1e0f7bbe905ff5b4aa918f5e76d8ab7ed6ac77f6ce51e",
+      "source": "github",
+      "published_at": "2027-01-01",
+      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/8",
+      "title": "hive-intelligence PR #8: refuse a CLIENTS_DIR that is not a directory"
+    },
+    {
+      "path": "content/2027-01-01_github_hive-intelligence-pr-9-add-optional-corpus-store-outside-git.md",
+      "sha256": "8e9695075fcef0b6e6c9076ddb4cf019aa411541467c37bc5ce3403ff824463a",
+      "source": "github",
+      "published_at": "2027-01-01",
+      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/9",
+      "title": "hive-intelligence PR #9: add an optional corpus store outside Git"
+    },
+    {
+      "path": "content/2027-01-02_github_hive-intelligence-pr-18-keep-search-working-when-a-card-header-cannot-be-read.md",
+      "sha256": "a072d7be5cbb91302dd92ffa5a3d6f6d95567256739c7db635e82fc5599e64ba",
+      "source": "github",
+      "published_at": "2027-01-02",
+      "url": "https://github.com/voyagerforge-dev/hive-intelligence/pull/18",
+      "title": "hive-intelligence PR #18: keep search working when a card's header cannot be read"
+    },
+    {
+      "path": "content/2027-01-02_site_hive-configuration-reference.md",
+      "sha256": "096377880ad59de0296e2c5667db21960e066450592143c862cee7b015d5e5e8",
+      "source": "site",
+      "published_at": "2027-01-02",
+      "url": "https://hive.voyagerforge.dev/docs/reference/configuration/",
+      "title": "Hive Intelligence: configuration reference, its variables and defaults"
+    },
+    {
+      "path": "content/2027-01-02_site_hive-deprecated-packages-and-old-names.md",
+      "sha256": "b737d706554dc88e950545cebfadb61699b9bbe57b0cf316966c3dd372d05574",
+      "source": "site",
+      "published_at": "2027-01-02",
+      "url": "https://hive.voyagerforge.dev/docs/deprecated/",
+      "title": "Hive Intelligence: deprecated packages, old distribution names and the move to one package"
+    },
+    {
+      "path": "content/2027-01-02_site_hive-home-page-one-package.md",
+      "sha256": "2bf04e980416ef74ba52a9ac1ad16390e561e69df9617790e7140c0124879115",
+      "source": "site",
+      "published_at": "2027-01-02",
+      "url": "https://hive.voyagerforge.dev",
+      "title": "Hive Intelligence: one vf-hive package, the 0.13.0 release and the replaced package names"
+    },
+    {
+      "path": "content/2027-01-02_site_hive-why-over-rag-and-recall-diagnosis.md",
+      "sha256": "bec98c484885a1667f369c324a5785af0d62d75a3a2c056e767fd43487384a55",
+      "source": "site",
+      "published_at": "2027-01-02",
+      "url": "https://hive.voyagerforge.dev/docs/concepts/why-hive-over-rag/",
+      "title": "Hive Intelligence: why Hive over traditional RAG, and how to diagnose recall"
     }
   ]
 }
